@@ -1,0 +1,7 @@
+Metric,Value,Requirement,Satisfied
+"Rise time, s",0.00794130725161767,"<= 0.02",1
+"Settling time, s",0.0130517037617886,"<= 0.05",1
+"Overshoot, percent",1.62509695338118,"<= 5",1
+"Steady-state tracking error, percent",3.28020439093796e-13,"Zero, within numerical tolerance",1
+"Gain margin, dB",19.5613296382834,">= 6",1
+"Phase margin, deg",54.3352780685341,">= 45",1

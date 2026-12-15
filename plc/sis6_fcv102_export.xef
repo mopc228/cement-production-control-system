@@ -1,0 +1,2999 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<FEFExchangeFile>
+	<fileHeader company="Schneider Automation" product="Unity Pro XL V13.0 - 170914B" dateTime="date_and_time#2026-11-28-15:11:6" content="Project source file" DTDVersion="41"></fileHeader>
+	<contentHeader name="Project" version="0.0.32" dateTime="date_and_time#2026-11-28-15:7:56"></contentHeader>
+	<commParameters>
+		<PLCAddress address="SYS" media="USB" nbTries="3" timeout="3000" highSpeed="0"></PLCAddress>
+		<simulatorAddress address="127.0.0.1" media="TCPIP" nbTries="3" timeout="3000"></simulatorAddress>
+		<bandwith animation="70" PLCMonitor="10" PLCScreen="10" diagnostic="10"></bandwith>
+	</commParameters>
+	<IOConf>
+		<PLC autoRun="false" MWInitZero="true" ColdStartOnly="false" ccotfActive="false" numberInternalWord="512" numberConstantWord="256" numberInternalBit="1504" numberInputWord="512" numberInputBit="1504">
+			<partItem family="Micro Basic" partNumber="BMXP342020" vendorName="Schneider Automation" version="02.70"></partItem>
+			<equipInfo topoAddress="\0.0\0.0" position="0"></equipInfo>
+			<configATS>
+				<busATS name="XBusMicro">
+					<equipInfo topoAddress="\0" position="0"></equipInfo>
+					<rackATS>
+						<partItem family="Rack" partNumber="BMXXBP0800" vendorName="Schneider Automation" version="01.00"></partItem>
+						<equipInfo topoAddress="\0.0\0" position="0"></equipInfo>
+						<powerSupply>
+							<partItem family="Supply" partNumber="BMXCPS2000" vendorName="Schneider Automation" version="01.00"></partItem>
+							<equipInfo topoAddress="\0.0\0.(P) (P)" position="-1"></equipInfo>
+						</powerSupply>
+						<moduleATS UCMod="true">
+							<partItem family="Micro Basic" partNumber="BMXP342020" vendorName="Schneider Automation" version="02.70"></partItem>
+							<equipInfo topoAddress="\0.0\0.0" position="0"></equipInfo>
+							<configModule>
+								<channelATS ASFCatKey="ModbusSerialPort" task="MAST" number="0">
+									<descFB code="0" version="255"></descFB>
+									<descIOB IOBFileName="IOB_3_0010000_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0x7"></hexaValue>
+										<hexaValue hexaValue="0xb04"></hexaValue>
+										<hexaValue hexaValue="0x2"></hexaValue>
+										<hexaValue hexaValue="0x1"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+								</channelATS>
+							</configModule>
+						</moduleATS>
+						<moduleATS>
+							<partItem family="Discrete" partNumber="BMXDDI1602" vendorName="Schneider Automation" version="02.00"></partItem>
+							<equipInfo topoAddress="\0.0\0.1" position="1"></equipInfo>
+							<configModule>
+								<channelATS ASFCatKey="BasicInRackTORInSTD_MASTER" task="MAST" number="0">
+									<descFB code="1" version="17"></descFB>
+									<descIOB IOBFileName="IOB_0_0002000_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0x1"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackTORInSTD_MASTER" task="MAST" number="8">
+									<descFB code="1" version="17"></descFB>
+									<descIOB IOBFileName="IOB_0_0002000_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0x1"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+								</channelATS>
+							</configModule>
+						</moduleATS>
+						<moduleATS>
+							<partItem family="Discrete" partNumber="BMXDDO1602" vendorName="Schneider Automation" version="02.00"></partItem>
+							<equipInfo topoAddress="\0.0\0.2" position="2"></equipInfo>
+							<configModule>
+								<channelATS ASFCatKey="BaInRackTOROutReactivateAndFallBackAndSupplyMonitoring_MASTER" task="MAST" number="0">
+									<descFB code="1" version="17"></descFB>
+									<descIOB IOBFileName="IOB_0_0102000_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0x16"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+								</channelATS>
+								<channelATS ASFCatKey="BaInRackTOROutReactivateAndFallBackAndSupplyMonitoring_MASTER" task="MAST" number="8">
+									<descFB code="1" version="17"></descFB>
+									<descIOB IOBFileName="IOB_0_0102000_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0x16"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+								</channelATS>
+							</configModule>
+						</moduleATS>
+						<moduleATS>
+							<partItem family="Analog" partNumber="BMXAMI0810" vendorName="Schneider Automation" version="01.00"></partItem>
+							<equipInfo topoAddress="\0.0\0.3" position="3"></equipInfo>
+							<configModule>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="0">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="1">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="2">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="3">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="4">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="5">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="6">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="7">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+							</configModule>
+						</moduleATS>
+						<moduleATS>
+							<partItem family="Analog" partNumber="BMXAMI0810" vendorName="Schneider Automation" version="01.00"></partItem>
+							<equipInfo topoAddress="\0.0\0.4" position="4"></equipInfo>
+							<configModule>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="0">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="1">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="2">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="3">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="4">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="5">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="6">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAInL2HighLevel0" task="MAST" number="7">
+									<descFB code="66" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0002010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd508"></hexaValue>
+										<hexaValue hexaValue="0x2af8"></hexaValue>
+										<hexaValue hexaValue="0x302"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+							</configModule>
+						</moduleATS>
+						<moduleATS>
+							<partItem family="Analog" partNumber="BMXAMO0410" vendorName="Schneider Automation" version="01.00"></partItem>
+							<equipInfo topoAddress="\0.0\0.5" position="5"></equipInfo>
+							<configModule>
+								<channelATS ASFCatKey="BasicInRackANAOutL2HighLevel8Channels" task="MAST" number="0">
+									<descFB code="67" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0102010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc00a"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd7c4"></hexaValue>
+										<hexaValue hexaValue="0x283c"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAOutL2HighLevel8Channels" task="MAST" number="1">
+									<descFB code="67" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0102010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc00a"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd7c4"></hexaValue>
+										<hexaValue hexaValue="0x283c"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAOutL2HighLevel8Channels" task="MAST" number="2">
+									<descFB code="67" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0102010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc00a"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd7c4"></hexaValue>
+										<hexaValue hexaValue="0x283c"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+								<channelATS ASFCatKey="BasicInRackANAOutL2HighLevel8Channels" task="MAST" number="3">
+									<descFB code="67" version="16"></descFB>
+									<descIOB IOBFileName="IOB_2_0102010_32S" version="1"></descIOB>
+									<paramKW>
+										<hexaValue hexaValue="0xc00a"></hexaValue>
+										<hexaValue hexaValue="0xd8f0"></hexaValue>
+										<hexaValue hexaValue="0x2710"></hexaValue>
+										<hexaValue hexaValue="0xd7c4"></hexaValue>
+										<hexaValue hexaValue="0x283c"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+									</paramKW>
+									<paramKPW>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x0"></hexaValue>
+										<hexaValue hexaValue="0x11"></hexaValue>
+									</paramKPW>
+								</channelATS>
+							</configModule>
+						</moduleATS>
+					</rackATS>
+				</busATS>
+			</configATS>
+		</PLC>
+	</IOConf>
+	<EFSource nameOfEFType="DINT_TO_REAL" version="1.00" dateTime="dt#2017-07-17-16:01:57">
+		<comment>Type conversion</comment>
+		<attribute name="TypeDescriptiveForm" value="  The function converts an input value of the DINT data type to a  BOOL, BYTE, WORD, DWORD, INT, UINT UDINT, REAL or TIME output value.&#xA;&#xA;  Note: The function converts strictly in accordance with IEC rules.&#xA;        Since this function has been realized as a generic function, there will also&#xA;        be a few illogical conversions, e.g. DINT_TO_BOOL.&#xA;&#xA;  When converting the data type DINT to the BOOL, BYTE, WORD, INT or UINT data type,&#xA;  the least significant bits of the input value are transferred to the output.&#xA;&#xA;  Negative input values cannot be converted into data types UDINT or UINT.&#xA;"></attribute>
+		<attribute name="IsTypeHidden" value="FALSE"></attribute>
+		<attribute name="TypeCodeCheckSumString" value="0000"></attribute>
+		<attribute name="TypeSignatureCheckSumString" value="FD21"></attribute>
+		<ExternalToolsOnly>
+			<inputParameters>
+				<variables name="IN" typeName="DINT">
+					<comment>Input value</comment>
+					<attribute name="PositionPin" value="1"></attribute>
+				</variables>
+			</inputParameters>
+			<outputParameters>
+				<variables name="OUT" typeName="REAL">
+					<comment>Output value</comment>
+					<attribute name="PositionPin" value="1"></attribute>
+				</variables>
+			</outputParameters>
+		</ExternalToolsOnly>
+	</EFSource>
+	<EFSource nameOfEFType="REAL_TO_DINT" version="1.00" dateTime="dt#2017-07-17-16:01:57">
+		<comment>Type conversion</comment>
+		<attribute name="TypeDescriptiveForm" value="  The function converts an input value of the REAL data type to a  BOOL, BYTE, WORD , DWORD, INT, DINT, UINT, UDINT data type or into the TIME data type.&#xA;&#xA;  Note: The function converts strictly in accordance with IEC rules.&#xA;        Since this function has been realized as a generic function,&#xA;        there will also be a few illogical conversions, e.g. REAL_TO_BOOL.&#xA;&#xA;  When converting to BOOL, BYTE, WORD, INT or UINT, the least significant bits of the&#xA;  input value are transferred to the output.&#xA;&#xA;  When converting to INT, DINT, UINT, UDINT and TIME, the IEC 559 rules for rounding are applied.&#xA;&#xA;  The following example shows how the IEC 559 rounding is applied.&#xA;  1.4 =&gt; 1&#xA;  1.5 =&gt; 2&#xA;  2.4 =&gt; 2&#xA;  2.5 =&gt; 2&#xA;  2.6 =&gt; 3&#xA;&#xA;  Negative input values can not be converted into data types UINT, UDINT or TIME.&#xA;"></attribute>
+		<attribute name="IsTypeHidden" value="FALSE"></attribute>
+		<attribute name="TypeCodeCheckSumString" value="0000"></attribute>
+		<attribute name="TypeSignatureCheckSumString" value="B38E"></attribute>
+		<ExternalToolsOnly>
+			<inputParameters>
+				<variables name="IN" typeName="REAL">
+					<comment>Input value</comment>
+					<attribute name="PositionPin" value="1"></attribute>
+				</variables>
+			</inputParameters>
+			<outputParameters>
+				<variables name="OUT" typeName="DINT">
+					<comment>Output value</comment>
+					<attribute name="PositionPin" value="1"></attribute>
+				</variables>
+			</outputParameters>
+		</ExternalToolsOnly>
+	</EFSource>
+	<EFBSource nameOfEFBType="TON" version="1.00" dateTime="dt#2017-07-17-15:26:04">
+		<comment>On delay</comment>
+		<attribute name="TypeDescriptiveForm" value="  The function block is used as the On delay.  When the function block is called for the first time, the initial state of ET is &quot;0&quot;.&#xA;"></attribute>
+		<attribute name="IsTypeHidden" value="FALSE"></attribute>
+		<attribute name="IsTypeDiagnostic" value="FALSE"></attribute>
+		<attribute name="TypeCodeCheckSumString" value="B257"></attribute>
+		<attribute name="TypeSignatureCheckSumString" value="16D2"></attribute>
+		<ExternalToolsOnly>
+			<inputParameters>
+				<variables name="IN" typeName="BOOL">
+					<comment>Start delay</comment>
+					<attribute name="PositionPin" value="1"></attribute>
+					<attribute name="IsPinDiagnosticable" value="0"></attribute>
+				</variables>
+				<variables name="PT" typeName="TIME">
+					<comment>Preset delay time</comment>
+					<attribute name="PositionPin" value="2"></attribute>
+				</variables>
+			</inputParameters>
+			<outputParameters>
+				<variables name="Q" typeName="BOOL">
+					<comment>Delayed output</comment>
+					<attribute name="PositionPin" value="1"></attribute>
+				</variables>
+				<variables name="ET" typeName="TIME">
+					<comment>Internal time</comment>
+					<attribute name="PositionPin" value="2"></attribute>
+				</variables>
+			</outputParameters>
+		</ExternalToolsOnly>
+	</EFBSource>
+	<EFSource nameOfEFType="TIME_TO_DINT" version="1.00" dateTime="dt#2017-07-17-16:01:57">
+		<comment>Type conversion</comment>
+		<attribute name="TypeDescriptiveForm" value="  The function converts an input value of the data type TIME to a  BOOL, BYTE, WORD, DWORD, INT, DINT, UINT, UDINT or REAL data type.&#xA;  Note: The function converts strictly in accordance with IEC rules.&#xA;        Since this function has been realized as a generic function,&#xA;        there will also be a few illogical conversions, e.g. TIME_TO_BOOL.&#xA;  While converting an input value of data type TIME into an output value of data type&#xA;  BOOL, BYTE, WORD, INT or UINT, the least significant bits, respectively,&#xA;  are transferred from the input to the output.&#xA;"></attribute>
+		<attribute name="IsTypeHidden" value="FALSE"></attribute>
+		<attribute name="TypeCodeCheckSumString" value="0000"></attribute>
+		<attribute name="TypeSignatureCheckSumString" value="451E"></attribute>
+		<ExternalToolsOnly>
+			<inputParameters>
+				<variables name="IN" typeName="TIME">
+					<comment>Input value</comment>
+					<attribute name="PositionPin" value="1"></attribute>
+				</variables>
+			</inputParameters>
+			<outputParameters>
+				<variables name="OUT" typeName="DINT">
+					<comment>Output value</comment>
+					<attribute name="PositionPin" value="1"></attribute>
+				</variables>
+			</outputParameters>
+		</ExternalToolsOnly>
+	</EFSource>
+	<dataBlock>
+		<variables name="ZIC102_SP" typeName="REAL" topologicalAddress="%MW0">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="2.2"></variableInit>
+		</variables>
+		<variables name="ZIC102_KP" typeName="REAL" topologicalAddress="%MW2">
+			<variableInit value="4.79"></variableInit>
+		</variables>
+		<variables name="ZIC102_TI" typeName="REAL" topologicalAddress="%MW4">
+			<variableInit value="0.021"></variableInit>
+		</variables>
+		<variables name="ZIC102_TD" typeName="REAL" topologicalAddress="%MW6">
+			<variableInit value="0.00416"></variableInit>
+		</variables>
+		<variables name="ZIC102_MAN" typeName="REAL" topologicalAddress="%MW8">
+			<variableInit value="3.624"></variableInit>
+		</variables>
+		<variables name="FCV102_DIST" typeName="REAL" topologicalAddress="%MW10">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="ZT102_PV" typeName="REAL" topologicalAddress="%MW20">
+			<variableInit value="2.2"></variableInit>
+		</variables>
+		<variables name="ZIC102_OUT" typeName="REAL" topologicalAddress="%MW22">
+			<variableInit value="3.624"></variableInit>
+		</variables>
+		<variables name="ZIC102_OUT_PCT" typeName="REAL" topologicalAddress="%MW24">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="ZIC102_ERR" typeName="REAL" topologicalAddress="%MW26">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="FT102_PV" typeName="REAL" topologicalAddress="%MW28">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="FCV102_POS_PCT" typeName="REAL" topologicalAddress="%MW30">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="SIM_TIME_MS" typeName="REAL" topologicalAddress="%MW32">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="ZIC102_KI" typeName="REAL" topologicalAddress="%MW34">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="ZIC102_KD" typeName="REAL" topologicalAddress="%MW36">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="ZIC102_TF" typeName="REAL" topologicalAddress="%MW38">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="ZIC102_AUTO" typeName="EBOOL" topologicalAddress="%M0">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="TRUE"></variableInit>
+		</variables>
+		<variables name="SIM_START_PB" typeName="EBOOL" topologicalAddress="%M1">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="SIM_STOP_PB" typeName="EBOOL" topologicalAddress="%M2">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="SIM_RESET_PB" typeName="EBOOL" topologicalAddress="%M3">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="M101_START_PB" typeName="EBOOL" topologicalAddress="%M4">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="M101_STOP_PB" typeName="EBOOL" topologicalAddress="%M5">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="ESD_PB" typeName="EBOOL" topologicalAddress="%M6">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="ESD_RESET_PB" typeName="EBOOL" topologicalAddress="%M7">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="SIM_RUN" typeName="EBOOL" topologicalAddress="%M20">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="M101_RUN" typeName="EBOOL" topologicalAddress="%M21">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="ESD_ACT" typeName="EBOOL" topologicalAddress="%M22">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="ZIC102_SAT_HI" typeName="EBOOL" topologicalAddress="%M23">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="ZIC102_SAT_LO" typeName="EBOOL" topologicalAddress="%M24">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="ZT102_HI" typeName="EBOOL" topologicalAddress="%M25">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="ZT102_LO" typeName="EBOOL" topologicalAddress="%M26">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="C_X0_MM" typeName="REAL">
+			<variableInit value="2.2"></variableInit>
+		</variables>
+		<variables name="C_U0_V" typeName="REAL">
+			<variableInit value="3.624"></variableInit>
+		</variables>
+		<variables name="C_UMIN_V" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="C_UMAX_V" typeName="REAL">
+			<variableInit value="5.0"></variableInit>
+		</variables>
+		<variables name="C_DT_S" typeName="REAL">
+			<variableInit value="5.000000E-005"></variableInit>
+		</variables>
+		<variables name="C_STROKE_MM" typeName="REAL">
+			<variableInit value="3.0"></variableInit>
+		</variables>
+		<variables name="C_FLOW_PER_MM" typeName="REAL">
+			<variableInit value="20.0"></variableInit>
+		</variables>
+		<variables name="PLANT_X1" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="PLANT_X2" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="PLANT_X3" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="PLANT_N1" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="PLANT_N2" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="PLANT_N3" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="PLANT_UDEV" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="PID_I" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="PID_D" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="PID_PV_PREV" typeName="REAL">
+			<variableInit value="2.2"></variableInit>
+		</variables>
+		<variables name="PID_E_PREV" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="PID_I_TRY" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="PID_U_UNSAT" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="PID_U" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="SIM_STEPS" typeName="DINT">
+			<variableInit value="0"></variableInit>
+		</variables>
+		<variables name="SOL_IN_TPH" typeName="REAL" topologicalAddress="%MW12">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="80.0"></variableInit>
+		</variables>
+		<variables name="KILN_Q_SP" typeName="REAL" topologicalAddress="%MW14">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="77.5"></variableInit>
+		</variables>
+		<variables name="LT106_PV" typeName="REAL" topologicalAddress="%MW40">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="65.0"></variableInit>
+		</variables>
+		<variables name="DT105_PV" typeName="REAL" topologicalAddress="%MW42">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="1600.0"></variableInit>
+		</variables>
+		<variables name="WIT101A_PV" typeName="REAL" topologicalAddress="%MW44">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="55.0"></variableInit>
+		</variables>
+		<variables name="WIT101B_PV" typeName="REAL" topologicalAddress="%MW46">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="29.0"></variableInit>
+		</variables>
+		<variables name="WIT104_PV" typeName="REAL" topologicalAddress="%MW48">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="1.7"></variableInit>
+		</variables>
+		<variables name="ST111_PV" typeName="REAL" topologicalAddress="%MW50">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="1.0"></variableInit>
+		</variables>
+		<variables name="TT111_PV" typeName="REAL" topologicalAddress="%MW52">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="1450.0"></variableInit>
+		</variables>
+		<variables name="MIX_V" typeName="REAL" topologicalAddress="%MW54">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="65.0"></variableInit>
+		</variables>
+		<variables name="KILN_Q_M3H" typeName="REAL" topologicalAddress="%MW56">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="77.5"></variableInit>
+		</variables>
+		<variables name="LINE_START_PB" typeName="EBOOL" topologicalAddress="%M8">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="LINE_STOP_PB" typeName="EBOOL" topologicalAddress="%M9">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="LINE_ON" typeName="EBOOL" topologicalAddress="%M10">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="TRUE"></variableInit>
+		</variables>
+		<variables name="CL101_RUN" typeName="EBOOL" topologicalAddress="%M27">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="TRUE"></variableInit>
+		</variables>
+		<variables name="M102_RUN" typeName="EBOOL" topologicalAddress="%M28">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="TRUE"></variableInit>
+		</variables>
+		<variables name="FCV109_OPN" typeName="EBOOL" topologicalAddress="%M29">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="TRUE"></variableInit>
+		</variables>
+		<variables name="BM101_RUN" typeName="EBOOL" topologicalAddress="%M30">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="TRUE"></variableInit>
+		</variables>
+		<variables name="WM101_RUN" typeName="EBOOL" topologicalAddress="%M31">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="TRUE"></variableInit>
+		</variables>
+		<variables name="CR101_RUN" typeName="EBOOL" topologicalAddress="%M32">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="TRUE"></variableInit>
+		</variables>
+		<variables name="WF102_RUN" typeName="EBOOL" topologicalAddress="%M33">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="TRUE"></variableInit>
+		</variables>
+		<variables name="WF101B_RUN" typeName="EBOOL" topologicalAddress="%M34">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="TRUE"></variableInit>
+		</variables>
+		<variables name="WF101A_RUN" typeName="EBOOL" topologicalAddress="%M35">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="TRUE"></variableInit>
+		</variables>
+		<variables name="LT106_LO" typeName="EBOOL" topologicalAddress="%M36">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="LT106_HI" typeName="EBOOL" topologicalAddress="%M37">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="DT105_LO" typeName="EBOOL" topologicalAddress="%M38">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="DT105_HI" typeName="EBOOL" topologicalAddress="%M39">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="ALARM_ANY" typeName="EBOOL" topologicalAddress="%M40">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="C_LINE_STEP" typeName="DINT">
+			<variableInit value="200"></variableInit>
+		</variables>
+		<variables name="C_LINE_END" typeName="DINT">
+			<variableInit value="2000"></variableInit>
+		</variables>
+		<variables name="LINE_T" typeName="DINT">
+			<variableInit value="2000"></variableInit>
+		</variables>
+		<variables name="C_MIX_DT" typeName="REAL">
+			<variableInit value="1.0"></variableInit>
+		</variables>
+		<variables name="C_TK_M3" typeName="REAL">
+			<variableInit value="100.0"></variableInit>
+		</variables>
+		<variables name="C_RHO_SOLID" typeName="REAL">
+			<variableInit value="2388.0"></variableInit>
+		</variables>
+		<variables name="C_TAU_RUN" typeName="REAL">
+			<variableInit value="60.0"></variableInit>
+		</variables>
+		<variables name="C_TAU_OFF" typeName="REAL">
+			<variableInit value="600.0"></variableInit>
+		</variables>
+		<variables name="C_LT_LO" typeName="REAL">
+			<variableInit value="20.0"></variableInit>
+		</variables>
+		<variables name="C_LT_HI" typeName="REAL">
+			<variableInit value="90.0"></variableInit>
+		</variables>
+		<variables name="C_DT_LO" typeName="REAL">
+			<variableInit value="1400.0"></variableInit>
+		</variables>
+		<variables name="C_DT_HI" typeName="REAL">
+			<variableInit value="1800.0"></variableInit>
+		</variables>
+		<variables name="MIX_RHO1" typeName="REAL">
+			<variableInit value="1600.0"></variableInit>
+		</variables>
+		<variables name="MIX_RHO2" typeName="REAL">
+			<variableInit value="1600.0"></variableInit>
+		</variables>
+		<variables name="MIX_SOL_EFF" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="MIX_QS" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="MIX_QIN" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="MIX_RHO_SS" typeName="REAL">
+			<variableInit value="1600.0"></variableInit>
+		</variables>
+		<variables name="MIX_TAU" typeName="REAL">
+			<variableInit value="60.0"></variableInit>
+		</variables>
+		<variables name="MIX_TIMER" typeName="EBOOL"></variables>
+		<variables name="WF101A_BLINK" typeName="EBOOL"></variables>
+		<variables name="WF101B_BLINK" typeName="EBOOL"></variables>
+		<variables name="WF102_BLINK" typeName="EBOOL"></variables>
+		<variables name="FCV102_OPEN" typeName="EBOOL"></variables>
+		<variables name="WATER_FLOW" typeName="BOOL"></variables>
+		<variables name="TT111_TGT" typeName="REAL">
+			<variableInit value="1450.0"></variableInit>
+		</variables>
+		<variables name="ALARM_BLINK" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="DT105_HI_0" typeName="EBOOL" topologicalAddress="%M39">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="FLOW_HARD2" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="FLOW_RAW" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="FLOW_WM_BM" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="FLOW_BM_TK" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="FLOW_TK_KILN" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="FLOW_CL_OUT" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="MIX_MS" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="MIX_DVOUT" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="BATCH_DV" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="BATCH_VS" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="C_LT_AGIT" typeName="REAL">
+			<variableInit value="25.0"></variableInit>
+		</variables>
+		<variables name="C_LT_EMPTY" typeName="REAL">
+			<variableInit value="5.0"></variableInit>
+		</variables>
+		<variables name="C_LT_FULL" typeName="REAL">
+			<variableInit value="95.0"></variableInit>
+		</variables>
+		<variables name="C_DT_TOL" typeName="REAL">
+			<variableInit value="20.0"></variableInit>
+		</variables>
+		<variables name="C_WATER_PRE" typeName="REAL">
+			<variableInit value="3.0"></variableInit>
+		</variables>
+		<variables name="C_TT_SP" typeName="REAL">
+			<variableInit value="1450.0"></variableInit>
+		</variables>
+		<variables name="C_TT_READY" typeName="REAL">
+			<variableInit value="1400.0"></variableInit>
+		</variables>
+		<variables name="C_TT_MIN" typeName="REAL">
+			<variableInit value="1300.0"></variableInit>
+		</variables>
+		<variables name="C_TT_AMB" typeName="REAL">
+			<variableInit value="25.0"></variableInit>
+		</variables>
+		<variables name="C_TT_ROT" typeName="REAL">
+			<variableInit value="300.0"></variableInit>
+		</variables>
+		<variables name="C_TT_FEED_K" typeName="REAL">
+			<variableInit value="0.5"></variableInit>
+		</variables>
+		<variables name="FEED_START_PB" typeName="EBOOL" topologicalAddress="%M11">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="FEED_STOP_PB" typeName="EBOOL" topologicalAddress="%M12">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="DISCH_START_PB" typeName="EBOOL" topologicalAddress="%M13">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="DISCH_STOP_PB" typeName="EBOOL" topologicalAddress="%M14">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="KILN_FEED" typeName="EBOOL" topologicalAddress="%M41">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="KILN_READY" typeName="EBOOL" topologicalAddress="%M42">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="FEED_ON" typeName="EBOOL" topologicalAddress="%M43">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="BATCH_ALM" typeName="EBOOL" topologicalAddress="%M44">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="DT105_SP" typeName="REAL" topologicalAddress="%MW58">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="1600.0"></variableInit>
+		</variables>
+		<variables name="WATER_TOT" typeName="REAL" topologicalAddress="%MW60">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="WATER_NEED" typeName="REAL" topologicalAddress="%MW62">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="BATCH_STEP" typeName="INT" topologicalAddress="%MW64">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="0"></variableInit>
+		</variables>
+		<variables name="BATCH_NO" typeName="DINT">
+			<variableInit value="0"></variableInit>
+		</variables>
+		<variables name="KILN_STEP" typeName="INT">
+			<variableInit value="0"></variableInit>
+		</variables>
+		<variables name="AUTO_OLD" typeName="BOOL">
+			<variableInit value="TRUE"></variableInit>
+		</variables>
+		<variables name="MAN_M101" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="MAN_FEED" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="MAN_DISCH" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="M101_CMD" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="FEED_CMD" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="DISCH_CMD" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="AGIT_PERMIT" typeName="BOOL">
+			<variableInit value="TRUE"></variableInit>
+		</variables>
+		<variables name="WATER_LIM" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="INFLOW_TRIP" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="RAW_READY" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="VLV_CLOSE" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="REG_ACTIVE" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="DT_OK" typeName="BOOL">
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="WATER_SP" typeName="REAL">
+			<variableInit value="2.2"></variableInit>
+		</variables>
+		<variables name="TT_START" typeName="REAL">
+			<variableInit value="25.0"></variableInit>
+		</variables>
+		<variables name="ST111_TGT" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="PLANT_UCOIL" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="MIX_VW" typeName="REAL">
+			<variableInit value="0.0"></variableInit>
+		</variables>
+		<variables name="KILN_T1" typeName="TON"></variables>
+		<variables name="KILN_T2" typeName="TON"></variables>
+		<variables name="KILN_T3" typeName="TON"></variables>
+		<variables name="KILN_T4" typeName="TON"></variables>
+		<variables name="BATCH_T1" typeName="TON"></variables>
+		<variables name="BATCH_T2" typeName="TON"></variables>
+		<variables name="BATCH_T3" typeName="TON"></variables>
+		<variables name="ALM_T1" typeName="TON"></variables>
+		<variables name="ALM_T2" typeName="TON"></variables>
+		<variables name="ALM_T3" typeName="TON"></variables>
+		<variables name="WATER_OPEN_PB" typeName="EBOOL" topologicalAddress="%M15">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+		<variables name="WATER_CLOSE_PB" typeName="EBOOL" topologicalAddress="%M16">
+			<attribute name="TimeStampSource" value="0"></attribute>
+			<variableInit value="FALSE"></variableInit>
+		</variables>
+	</dataBlock>
+	<Motion></Motion>
+	<logicConf>
+		<resource resName="Micro Basic" resIdent="BMX P34 2020 02.70">
+			<taskDesc task="MAST" taskType="periodic" valueType="10" maxExecTime="250">
+				<sectionDesc name="S1_INIT" SectionOrder="1"></sectionDesc>
+				<sectionDesc name="S2_COMMANDS" SectionOrder="2"></sectionDesc>
+				<sectionDesc name="S3_REGULATOR" SectionOrder="3"></sectionDesc>
+				<sectionDesc name="S4_PLANT_MODEL" SectionOrder="4"></sectionDesc>
+				<sectionDesc name="S5_SCALING_ALARMS" SectionOrder="5"></sectionDesc>
+				<sectionDesc name="S6_LINE_AUTO" SectionOrder="6"></sectionDesc>
+				<sectionDesc name="S7_MIXER_MODEL" SectionOrder="7"></sectionDesc>
+				<sectionDesc name="S8_ALARMS" SectionOrder="8"></sectionDesc>
+				<sectionDesc name="S9_HMI_ANIM" SectionOrder="9"></sectionDesc>
+				<sectionDesc name="S10_BATCH_AUTO" SectionOrder="10"></sectionDesc>
+			</taskDesc>
+			<FMDesc name="Functional Project" FMId="ROOT"></FMDesc>
+		</resource>
+	</logicConf>
+	<program>
+		<identProgram name="S1_INIT" type="section" task="MAST"></identProgram>
+		<STSource>IF %S13 OR SIM_RESET_PB THEN
+    C_X0_MM       := 2.2;       
+    C_U0_V        := 3.624;     
+    C_UMIN_V      := 0.0;
+    C_UMAX_V      := 5.0;
+    C_DT_S        := 5.0E-5;  
+    C_STROKE_MM   := 3.0;     
+    C_FLOW_PER_MM := 20.0;  
+
+    ZIC102_KP   := 4.79;       
+    ZIC102_TI   := 0.021;
+    ZIC102_TD   := 0.00416;
+    ZIC102_AUTO := TRUE;        
+    ZIC102_SP   := 0.0;      
+    ZIC102_MAN  := 0.0;
+    ZIC102_OUT  := 0.0;
+    ZIC102_ERR  := 0.0;
+    FCV102_DIST := 0.0;
+    WATER_SP    := 2.2;   
+
+    PLANT_X1    := -C_X0_MM;   
+    PLANT_X2    := 0.0;
+    PLANT_X3    := 0.0;
+    ZT102_PV    := 0.0;
+    PID_I       := 0.0;
+    PID_D       := 0.0;
+    PID_PV_PREV := 0.0;
+    PID_E_PREV  := 0.0;
+    SIM_STEPS   := 0;
+
+    
+    C_MIX_DT    := 1.0;   
+    C_TK_M3     := 100.0;    
+    C_RHO_SOLID := 2388.0;     
+    C_TAU_RUN   := 60.0;        
+    C_TAU_OFF   := 600.0;       
+    C_LT_LO     := 20.0;        
+    C_LT_AGIT   := 25.0;        
+    C_LT_EMPTY  := 5.0;       
+    C_LT_FULL   := 95.0;  
+    C_LT_HI     := 98.0;       
+    C_DT_LO     := 1400.0;     
+    C_DT_HI     := 1800.0;
+    C_DT_TOL    := 20.0;        
+    C_WATER_PRE := 3.0;        
+    DT105_SP    := 1600.0;      
+    SOL_IN_TPH  := 80.0;        
+    KILN_Q_SP   := 77.5;        
+
+    MIX_V       := 65.0;
+    MIX_VW      := MIX_V * (C_RHO_SOLID - 1600.0) / (C_RHO_SOLID - 1000.0); 
+    MIX_MS      := (MIX_V - MIX_VW) * C_RHO_SOLID / 1000.0;             
+    MIX_RHO_SS  := 1600.0;
+    MIX_RHO1    := 1600.0;
+    MIX_RHO2    := 1600.0;
+    DT105_PV    := 1600.0;
+    LT106_PV    := 65.0;
+    MIX_SOL_EFF := 0.0;
+    KILN_Q_M3H  := 0.0;
+    WIT101A_PV  := 0.0;
+    WIT101B_PV  := 0.0;
+    WIT104_PV   := 0.0;
+    WATER_TOT   := 0.0;
+    WATER_NEED  := 0.0;
+
+    C_LINE_STEP := 200;         
+    C_LINE_END  := 600;        
+    LINE_T      := 0;
+    C_TT_SP     := 1450.0;      
+    C_TT_READY  := 1400.0;      
+    C_TT_MIN    := 1300.0;      
+    C_TT_AMB    := 25.0;        
+    C_TT_ROT    := 300.0;       
+    C_TT_FEED_K := 0.5;        
+    TT111_PV    := 25.0;
+    TT111_TGT   := 25.0;
+    TT_START    := 25.0;
+    ST111_PV    := 0.0;
+    ST111_TGT   := 0.0;
+
+    SIM_RUN     := FALSE;
+    ESD_ACT     := FALSE;
+    LINE_ON     := FALSE;
+    KILN_STEP   := 0;
+    BATCH_STEP  := 0;
+    BATCH_NO    := 0;
+    KILN_READY  := FALSE;
+    RAW_READY   := FALSE;
+    MAN_M101    := FALSE;
+    MAN_FEED    := FALSE;
+    MAN_DISCH   := FALSE;
+    M101_RUN    := FALSE;
+    FEED_ON     := FALSE;
+    KILN_FEED   := FALSE;
+    AGIT_PERMIT := TRUE;
+    INFLOW_TRIP := FALSE;
+    WATER_LIM   := FALSE;
+    BATCH_ALM   := FALSE;
+    AUTO_OLD    := TRUE;
+END_IF;
+</STSource>
+	</program>
+	<program>
+		<identProgram name="S2_COMMANDS" type="section" task="MAST"></identProgram>
+		<STSource>SIM_RUN := (SIM_RUN OR SIM_START_PB) AND NOT SIM_STOP_PB;
+
+ESD_ACT := ESD_PB OR (ESD_ACT AND NOT ESD_RESET_PB);
+
+LINE_ON := (LINE_ON OR LINE_START_PB) AND NOT LINE_STOP_PB AND NOT ESD_ACT;
+
+IF ESD_ACT THEN
+    ZIC102_AUTO := FALSE;
+END_IF;
+
+IF ZIC102_AUTO AND NOT AUTO_OLD THEN
+    BATCH_STEP := 1;
+END_IF;
+
+IF NOT ZIC102_AUTO AND AUTO_OLD THEN
+    MAN_M101   := M101_RUN;
+    MAN_FEED   := FEED_ON;
+    MAN_DISCH  := KILN_FEED;
+    BATCH_STEP := 0;
+END_IF;
+AUTO_OLD := ZIC102_AUTO;
+
+IF ZIC102_AUTO THEN
+    MAN_M101  := FALSE;
+    MAN_FEED  := FALSE;
+    MAN_DISCH := FALSE;
+ELSE
+    MAN_M101  := (MAN_M101  OR M101_START_PB)  AND NOT M101_STOP_PB;
+    MAN_FEED  := (MAN_FEED  OR FEED_START_PB)  AND NOT FEED_STOP_PB;
+    MAN_DISCH := (MAN_DISCH OR DISCH_START_PB) AND NOT DISCH_STOP_PB;
+    IF WATER_OPEN_PB THEN
+        ZIC102_MAN := WATER_SP * C_U0_V / C_X0_MM;
+    END_IF;
+    IF WATER_CLOSE_PB THEN
+        ZIC102_MAN := 0.0;
+    END_IF;
+
+    ZIC102_SP := ZT102_PV;
+END_IF;
+
+IF ESD_ACT THEN
+    ZIC102_MAN := 0.0;
+    MAN_M101   := FALSE;
+    MAN_FEED   := FALSE;
+    MAN_DISCH  := FALSE;
+END_IF;
+
+IF ZIC102_SP   &gt; C_STROKE_MM THEN ZIC102_SP   := C_STROKE_MM; END_IF;
+IF ZIC102_SP   &lt; 0.0         THEN ZIC102_SP   := 0.0;         END_IF;
+IF ZIC102_MAN  &gt; C_UMAX_V    THEN ZIC102_MAN  := C_UMAX_V;    END_IF;
+IF ZIC102_MAN  &lt; C_UMIN_V    THEN ZIC102_MAN  := C_UMIN_V;    END_IF;
+IF ZIC102_KP   &lt; 0.0         THEN ZIC102_KP   := 0.0;         END_IF;
+IF ZIC102_KP   &gt; 20.0        THEN ZIC102_KP   := 20.0;        END_IF;
+IF ZIC102_TI   &lt; 0.001       THEN ZIC102_TI   := 0.001;       END_IF;
+IF ZIC102_TI   &gt; 10.0        THEN ZIC102_TI   := 10.0;        END_IF;
+IF ZIC102_TD   &lt; 0.0         THEN ZIC102_TD   := 0.0;         END_IF;
+IF ZIC102_TD   &gt; 0.1         THEN ZIC102_TD   := 0.1;         END_IF;
+IF FCV102_DIST &lt; -2.0        THEN FCV102_DIST := -2.0;        END_IF;
+IF FCV102_DIST &gt; 2.0         THEN FCV102_DIST := 2.0;         END_IF;
+IF SOL_IN_TPH  &lt; 20.0        THEN SOL_IN_TPH  := 20.0;        END_IF;
+IF SOL_IN_TPH  &gt; 120.0       THEN SOL_IN_TPH  := 120.0;       END_IF;
+IF KILN_Q_SP   &lt; 20.0        THEN KILN_Q_SP   := 20.0;        END_IF;
+IF KILN_Q_SP   &gt; 120.0       THEN KILN_Q_SP   := 120.0;       END_IF;
+IF DT105_SP    &lt; 1450.0      THEN DT105_SP    := 1450.0;      END_IF;
+IF DT105_SP    &gt; 1750.0      THEN DT105_SP    := 1750.0;      END_IF;
+
+ZIC102_KI := ZIC102_KP / ZIC102_TI;
+ZIC102_KD := ZIC102_KP * ZIC102_TD;
+ZIC102_TF := ZIC102_TD / 10.0;
+</STSource>
+	</program>
+	<program>
+		<identProgram name="S3_REGULATOR" type="section" task="MAST"></identProgram>
+		<STSource>VLV_CLOSE := ESD_ACT OR WATER_LIM OR INFLOW_TRIP OR (ZIC102_AUTO AND (ZIC102_SP &lt;= 0.05));
+
+IF SIM_RUN THEN
+    ZIC102_ERR := ZIC102_SP - ZT102_PV;
+
+    PID_D := (ZIC102_TF * PID_D + ZIC102_KD * (ZT102_PV - PID_PV_PREV)) / (ZIC102_TF + C_DT_S);
+    PID_PV_PREV := ZT102_PV;
+
+    IF VLV_CLOSE THEN
+        PID_U := 0.0;
+        PID_I := 0.0;
+    ELSIF ZIC102_AUTO THEN
+        PID_I_TRY   := PID_I + 0.5 * ZIC102_KI * C_DT_S * (ZIC102_ERR + PID_E_PREV);
+        PID_U_UNSAT := C_U0_V + ZIC102_KP * ZIC102_ERR + PID_I_TRY - PID_D;
+        IF ((PID_U_UNSAT &gt; C_UMAX_V) AND (ZIC102_ERR &gt; 0.0))
+        OR ((PID_U_UNSAT &lt; C_UMIN_V) AND (ZIC102_ERR &lt; 0.0)) THEN
+            PID_I := PID_I;
+        ELSE
+            PID_I := PID_I_TRY;
+        END_IF;
+        PID_U := C_U0_V + ZIC102_KP * ZIC102_ERR + PID_I - PID_D;
+    ELSE
+        PID_U := ZIC102_MAN;
+        PID_I := PID_U - C_U0_V - ZIC102_KP * ZIC102_ERR + PID_D;
+    END_IF;
+
+    PID_E_PREV := ZIC102_ERR;
+
+    IF PID_U &gt; C_UMAX_V THEN PID_U := C_UMAX_V; END_IF;
+    IF PID_U &lt; C_UMIN_V THEN PID_U := C_UMIN_V; END_IF;
+    ZIC102_OUT := PID_U;
+
+    IF ZIC102_AUTO OR VLV_CLOSE THEN
+        ZIC102_MAN := ZIC102_OUT;
+    END_IF;
+END_IF;
+</STSource>
+	</program>
+	<program>
+		<identProgram name="S4_PLANT_MODEL" type="section" task="MAST"></identProgram>
+		<STSource>
+IF SIM_RUN THEN
+    
+    IF VLV_CLOSE THEN
+        PLANT_UCOIL := 0.0;
+    ELSE
+        PLANT_UCOIL := ZIC102_OUT + FCV102_DIST;
+        IF PLANT_UCOIL &gt; C_UMAX_V THEN PLANT_UCOIL := C_UMAX_V; END_IF;
+        IF PLANT_UCOIL &lt; C_UMIN_V THEN PLANT_UCOIL := C_UMIN_V; END_IF;
+    END_IF;
+    PLANT_UDEV := PLANT_UCOIL - C_U0_V;
+
+    PLANT_N1 :=  0.999999801  * PLANT_X1 + 4.99976761E-5 * PLANT_X2 + 1.23643233E-9 * PLANT_X3 + 1.20537274E-7 * PLANT_UDEV;
+    PLANT_N2 := -0.0118809907 * PLANT_X1 + 0.999860897   * PLANT_X2 + 4.91875756E-5 * PLANT_X3 + 0.00721252192 * PLANT_UDEV;
+    PLANT_N3 := -472.647886   * PLANT_X1 - 5.53775845    * PLANT_X2 + 0.967633593   * PLANT_X3 + 286.927524   * PLANT_UDEV;
+    PLANT_X1 := PLANT_N1;
+    PLANT_X2 := PLANT_N2;
+    PLANT_X3 := PLANT_N3;
+
+    IF C_X0_MM + PLANT_X1 &lt; 0.0 THEN
+        PLANT_X1 := -C_X0_MM;
+        IF PLANT_X2 &lt; 0.0 THEN PLANT_X2 := 0.0; END_IF;
+        IF PLANT_X3 &lt; 0.0 THEN PLANT_X3 := 0.0; END_IF;
+    END_IF;
+    IF C_X0_MM + PLANT_X1 &gt; C_STROKE_MM THEN
+        PLANT_X1 := C_STROKE_MM - C_X0_MM;
+        IF PLANT_X2 &gt; 0.0 THEN PLANT_X2 := 0.0; END_IF;
+        IF PLANT_X3 &gt; 0.0 THEN PLANT_X3 := 0.0; END_IF;
+    END_IF;
+
+    ZT102_PV  := C_X0_MM + PLANT_X1;
+    SIM_STEPS := SIM_STEPS + 1;
+END_IF;
+</STSource>
+	</program>
+	<program>
+		<identProgram name="S5_SCALING_ALARMS" type="section" task="MAST"></identProgram>
+		<STSource>
+FT102_PV       := ZT102_PV * C_FLOW_PER_MM;          (* water flow, m3/h    *)
+FCV102_POS_PCT := ZT102_PV / C_STROKE_MM * 100.0;    (* valve opening, %    *)
+ZIC102_OUT_PCT := ZIC102_OUT / C_UMAX_V * 100.0;     (* output, % of 5 V    *)
+SIM_TIME_MS    := DINT_TO_REAL(SIM_STEPS) * C_DT_S * 1000.0;  (* valve model time, ms *)
+</STSource>
+	</program>
+	<program>
+		<identProgram name="S6_LINE_AUTO" type="section" task="MAST"></identProgram>
+		<STSource>KILN_T1 (IN := (KILN_STEP = 1) AND SIM_RUN, PT := T#2s);    
+KILN_T2 (IN := (KILN_STEP = 2) AND SIM_RUN, PT := T#3s);    
+KILN_T3 (IN := (KILN_STEP = 3) AND SIM_RUN, PT := T#30s);   
+KILN_T4 (IN := (KILN_STEP = 6) AND SIM_RUN, PT := T#4s);    
+
+IF ESD_ACT THEN
+    KILN_STEP := 0;
+ELSIF SIM_RUN THEN
+    CASE KILN_STEP OF
+    0:  IF LINE_ON THEN KILN_STEP := 1; END_IF;
+    1:  IF NOT LINE_ON THEN KILN_STEP := 6;
+        ELSIF KILN_T1.Q THEN KILN_STEP := 2; END_IF;
+    2:  IF NOT LINE_ON THEN KILN_STEP := 5;
+        ELSIF KILN_T2.Q THEN KILN_STEP := 3; END_IF;
+    3:  IF NOT LINE_ON THEN KILN_STEP := 5;
+        ELSIF KILN_T3.Q THEN KILN_STEP := 4; END_IF;
+    4:  IF NOT LINE_ON THEN KILN_STEP := 5; END_IF;
+    5:  IF LINE_ON THEN KILN_STEP := 2;
+        ELSIF TT111_PV &lt; C_TT_ROT THEN KILN_STEP := 6; END_IF;
+    6:  IF LINE_ON THEN KILN_STEP := 1;
+        ELSIF KILN_T4.Q THEN KILN_STEP := 0; END_IF;
+    ELSE
+        KILN_STEP := 0;
+    END_CASE;
+END_IF;
+
+CL101_RUN  := KILN_STEP &gt;= 1;
+M102_RUN   := (KILN_STEP &gt;= 2) AND (KILN_STEP &lt;= 5);
+FCV109_OPN := (KILN_STEP = 3) OR (KILN_STEP = 4);
+
+IF (KILN_STEP = 4) AND (TT111_PV &gt;= C_TT_READY) THEN KILN_READY := TRUE; END_IF;
+IF (KILN_STEP &lt;&gt; 4) OR (TT111_PV &lt; C_TT_MIN) THEN KILN_READY := FALSE; END_IF;
+
+IF SIM_RUN THEN
+    IF KILN_STEP = 3 THEN
+        IF TIME_TO_DINT(KILN_T3.ET) &lt; 50 THEN
+            TT_START := TT111_PV;
+        END_IF;
+        TT111_TGT := C_TT_SP;
+        TT111_PV  := TT_START + (C_TT_SP - TT_START) * DINT_TO_REAL(TIME_TO_DINT(KILN_T3.ET)) / 30000.0;
+    ELSIF KILN_STEP = 4 THEN
+        TT111_TGT := C_TT_SP - C_TT_FEED_K * KILN_Q_M3H;
+        TT111_PV  := TT111_PV + 0.002 * (TT111_TGT - TT111_PV);
+    ELSE
+        TT111_TGT := C_TT_AMB;
+        TT111_PV  := TT111_PV + 0.00125 * (TT111_TGT - TT111_PV);
+    END_IF;
+
+    IF M102_RUN THEN
+        IF KILN_FEED THEN
+            ST111_TGT := KILN_Q_M3H / 77.5;      
+            IF ST111_TGT &lt; 0.5 THEN ST111_TGT := 0.5; END_IF;
+            IF ST111_TGT &gt; 1.5 THEN ST111_TGT := 1.5; END_IF;
+        ELSE
+            ST111_TGT := 0.3;
+        END_IF;
+    ELSE
+        ST111_TGT := 0.0;
+    END_IF;
+    ST111_PV := ST111_PV + 0.01 * (ST111_TGT - ST111_PV);
+END_IF;
+
+IF ESD_ACT THEN
+    LINE_T := 0;
+ELSIF SIM_RUN THEN
+    IF LINE_ON THEN
+        IF LINE_T &lt; C_LINE_END THEN LINE_T := LINE_T + 1; END_IF;
+    ELSE
+        IF LINE_T &gt; 0 THEN LINE_T := LINE_T - 1; END_IF;
+    END_IF;
+END_IF;
+BM101_RUN := LINE_T &gt;= 1;
+WM101_RUN := LINE_T &gt;= C_LINE_STEP;
+CR101_RUN := LINE_T &gt;= 2 * C_LINE_STEP;
+RAW_READY := LINE_T &gt;= C_LINE_END;
+</STSource>
+	</program>
+	<program>
+		<identProgram name="S7_MIXER_MODEL" type="section" task="MAST"></identProgram>
+		<STSource>IF ZIC102_AUTO THEN
+    M101_CMD  := (BATCH_STEP &gt;= 1) AND (BATCH_STEP &lt;= 4) AND (LT106_PV &gt;= C_LT_AGIT);
+    FEED_CMD  := (BATCH_STEP = 3);
+    DISCH_CMD := (BATCH_STEP = 5);
+ELSE
+    M101_CMD  := MAN_M101;
+    FEED_CMD  := MAN_FEED;
+    DISCH_CMD := MAN_DISCH;
+END_IF;
+
+IF LT106_PV &lt;= C_LT_LO   THEN AGIT_PERMIT := FALSE; END_IF;
+IF LT106_PV &gt;= C_LT_AGIT THEN AGIT_PERMIT := TRUE;  END_IF;
+M101_RUN := M101_CMD AND AGIT_PERMIT AND NOT ESD_ACT;
+
+IF LT106_PV &gt;= C_LT_FULL       THEN WATER_LIM := TRUE;  END_IF;
+IF LT106_PV &lt;  C_LT_FULL - 2.0 THEN WATER_LIM := FALSE; END_IF;
+
+IF LT106_PV &gt;= C_LT_HI   THEN INFLOW_TRIP := TRUE;  END_IF;
+IF LT106_PV &lt;  C_LT_FULL THEN INFLOW_TRIP := FALSE; END_IF;
+
+FEED_ON    := FEED_CMD AND RAW_READY AND NOT INFLOW_TRIP AND NOT ESD_ACT;
+WF101A_RUN := FEED_ON;
+WF101B_RUN := FEED_ON;
+WF102_RUN  := FEED_ON;
+
+KILN_FEED := DISCH_CMD AND KILN_READY AND (LT106_PV &gt; C_LT_EMPTY) AND NOT ESD_ACT;
+
+IF NOT RAW_READY OR INFLOW_TRIP THEN
+    MAN_FEED := FALSE;
+END_IF;
+IF NOT KILN_READY OR (LT106_PV &lt;= C_LT_EMPTY) THEN
+    MAN_DISCH := FALSE;
+END_IF;
+
+IF SIM_RUN THEN
+
+    IF FEED_ON THEN
+        MIX_SOL_EFF := SOL_IN_TPH;
+        WIT101A_PV  := SOL_IN_TPH * 55.0 / 85.7;   
+        WIT101B_PV  := SOL_IN_TPH * 29.0 / 85.7;
+        WIT104_PV   := SOL_IN_TPH * 1.7 / 85.7;
+    ELSE
+        MIX_SOL_EFF := 0.0;
+        WIT101A_PV  := 0.0;
+        WIT101B_PV  := 0.0;
+        WIT104_PV   := 0.0;
+    END_IF;
+    IF KILN_FEED THEN
+        KILN_Q_M3H := KILN_Q_SP;
+    ELSE
+        KILN_Q_M3H := 0.0;
+    END_IF;
+    MIX_QS  := MIX_SOL_EFF * 1000.0 / C_RHO_SOLID;   
+    MIX_QIN := FT102_PV + MIX_QS;                    
+
+    MIX_VW := MIX_VW + FT102_PV * C_MIX_DT / 3600.0;
+    MIX_MS := MIX_MS + MIX_SOL_EFF * C_MIX_DT / 3600.0;
+    MIX_V  := MIX_VW + MIX_MS * 1000.0 / C_RHO_SOLID;
+    IF MIX_V &gt; 0.001 THEN
+
+        MIX_DVOUT := KILN_Q_M3H * C_MIX_DT / 3600.0;
+        IF MIX_DVOUT &gt; MIX_V THEN MIX_DVOUT := MIX_V; END_IF;
+        MIX_VW := MIX_VW - MIX_DVOUT * MIX_VW / MIX_V;
+        MIX_MS := MIX_MS - MIX_DVOUT * MIX_MS / MIX_V;
+        MIX_V  := MIX_VW + MIX_MS * 1000.0 / C_RHO_SOLID;
+    END_IF;
+    IF MIX_V &gt; C_TK_M3 THEN
+        MIX_VW := MIX_VW * C_TK_M3 / MIX_V;
+        MIX_MS := MIX_MS * C_TK_M3 / MIX_V;
+        MIX_V  := C_TK_M3;
+    END_IF;
+    LT106_PV := MIX_V / C_TK_M3 * 100.0;
+
+    IF MIX_V &gt; 0.5 THEN
+        MIX_RHO_SS := (MIX_MS + MIX_VW) * 1000.0 / MIX_V;
+    END_IF;
+
+    IF M101_RUN THEN MIX_TAU := C_TAU_RUN; ELSE MIX_TAU := C_TAU_OFF; END_IF;
+    MIX_RHO1 := MIX_RHO1 + (MIX_RHO_SS - MIX_RHO1) * C_MIX_DT / MIX_TAU;
+    MIX_RHO2 := MIX_RHO2 + (MIX_RHO1   - MIX_RHO2) * C_MIX_DT / MIX_TAU;
+    DT105_PV := MIX_RHO2;
+
+    WATER_TOT := WATER_TOT + FT102_PV * C_MIX_DT / 3600.0;
+END_IF;
+</STSource>
+	</program>
+	<program>
+		<identProgram name="S8_ALARMS" type="section" task="MAST"></identProgram>
+		<STSource>IF SIM_RUN THEN
+    REG_ACTIVE := ZIC102_AUTO AND NOT VLV_CLOSE;
+
+    ALM_T1 (IN := REG_ACTIVE AND (ZIC102_OUT &gt;= C_UMAX_V), PT := T#5s);
+    ALM_T2 (IN := REG_ACTIVE AND (ZIC102_OUT &lt;= C_UMIN_V), PT := T#5s);
+    
+    ALM_T3 (IN := ((REG_ACTIVE AND (ZIC102_SP &gt; 0.2))
+               OR (NOT ZIC102_AUTO AND NOT VLV_CLOSE AND (ZIC102_MAN &gt; 0.5)))
+               AND (ZT102_PV &lt; 0.1), PT := T#3s);
+
+    ZIC102_SAT_HI := ALM_T1.Q;                      
+    ZIC102_SAT_LO := ALM_T2.Q;                     
+    ZT102_LO      := ALM_T3.Q;                   
+    ZT102_HI      := ZT102_PV &gt; 2.9;             
+
+    LT106_LO := M101_CMD AND NOT AGIT_PERMIT;        
+    LT106_HI := INFLOW_TRIP;                       
+    DT105_LO := KILN_FEED AND (DT105_PV &lt; C_DT_LO);  
+    DT105_HI := KILN_FEED AND (DT105_PV &gt; C_DT_HI);
+END_IF;
+
+ALARM_ANY := LT106_LO OR LT106_HI OR DT105_LO OR DT105_HI
+          OR ZIC102_SAT_HI OR ZIC102_SAT_LO OR ZT102_HI OR ZT102_LO
+          OR BATCH_ALM OR ESD_ACT;
+</STSource>
+	</program>
+	<program>
+		<identProgram name="S9_HMI_ANIM" type="section" task="MAST"></identProgram>
+		<STSource>MIX_TIMER    := M101_RUN   AND SIM_RUN AND %S6;
+WF101A_BLINK := WF101A_RUN AND SIM_RUN AND %S6;
+WF101B_BLINK := WF101B_RUN AND SIM_RUN AND %S6;
+WF102_BLINK  := WF102_RUN  AND SIM_RUN AND %S6;
+FCV102_OPEN  := FCV102_POS_PCT &gt; 1.0;
+WATER_FLOW   := FT102_PV &gt; 0.5;
+ALARM_BLINK  := ALARM_ANY AND %S6;
+FLOW_HARD2   := WF101A_RUN AND CR101_RUN;
+FLOW_RAW     := FLOW_HARD2 OR WF101B_RUN;
+FLOW_WM_BM   := WM101_RUN AND FLOW_RAW;
+FLOW_BM_TK   := BM101_RUN AND FLOW_WM_BM;
+FLOW_TK_KILN := KILN_FEED;
+FLOW_CL_OUT  := CL101_RUN AND M102_RUN AND KILN_FEED;
+DT105_PV := DINT_TO_REAL(REAL_TO_DINT(DT105_PV));
+FT102_PV       := DINT_TO_REAL(REAL_TO_DINT(FT102_PV * 10.0)) / 10.0;
+FCV102_POS_PCT := DINT_TO_REAL(REAL_TO_DINT(FCV102_POS_PCT * 10.0)) / 10.0;
+LT106_PV       := DINT_TO_REAL(REAL_TO_DINT(LT106_PV * 10.0)) / 10.0;
+MIX_V          := DINT_TO_REAL(REAL_TO_DINT(MIX_V * 10.0)) / 10.0;
+WIT101A_PV     := DINT_TO_REAL(REAL_TO_DINT(WIT101A_PV * 10.0)) / 10.0;
+WIT101B_PV     := DINT_TO_REAL(REAL_TO_DINT(WIT101B_PV * 10.0)) / 10.0;
+WIT104_PV      := DINT_TO_REAL(REAL_TO_DINT(WIT104_PV * 10.0)) / 10.0;
+MIX_SOL_EFF    := DINT_TO_REAL(REAL_TO_DINT(MIX_SOL_EFF * 10.0)) / 10.0;
+KILN_Q_M3H     := DINT_TO_REAL(REAL_TO_DINT(KILN_Q_M3H * 10.0)) / 10.0;
+ZIC102_OUT     := DINT_TO_REAL(REAL_TO_DINT(ZIC102_OUT * 100.0)) / 100.0;
+(* rounding of operator entries and setpoints for the HMI *)
+ZIC102_SP   := DINT_TO_REAL(REAL_TO_DINT(ZIC102_SP * 100.0)) / 100.0;
+ZIC102_MAN  := DINT_TO_REAL(REAL_TO_DINT(ZIC102_MAN * 100.0)) / 100.0;
+ZIC102_KP   := DINT_TO_REAL(REAL_TO_DINT(ZIC102_KP * 100.0)) / 100.0;
+FCV102_DIST := DINT_TO_REAL(REAL_TO_DINT(FCV102_DIST * 100.0)) / 100.0;
+SOL_IN_TPH  := DINT_TO_REAL(REAL_TO_DINT(SOL_IN_TPH * 10.0)) / 10.0;
+KILN_Q_SP   := DINT_TO_REAL(REAL_TO_DINT(KILN_Q_SP * 10.0)) / 10.0;
+DT105_SP    := DINT_TO_REAL(REAL_TO_DINT(DT105_SP));
+WATER_NEED  := DINT_TO_REAL(REAL_TO_DINT(WATER_NEED * 10.0)) / 10.0;
+(* spool position with the resolution of a real sensor, 0.001 mm *)
+ZT102_PV    := DINT_TO_REAL(REAL_TO_DINT(ZT102_PV * 1000.0)) / 1000.0;
+ST111_PV    := DINT_TO_REAL(REAL_TO_DINT(ZT102_PV * 1000.0)) / 1000.0;
+</STSource>
+	</program>
+	<program>
+		<identProgram name="S10_BATCH_AUTO" type="section" task="MAST"></identProgram>
+		<STSource>DT_OK := (DT105_PV &gt;= DT105_SP - C_DT_TOL) AND (DT105_PV &lt;= DT105_SP + C_DT_TOL);
+
+BATCH_T1 (IN := (BATCH_STEP = 4) AND SIM_RUN, PT := T#10s);            
+BATCH_T2 (IN := (BATCH_STEP = 4) AND DT_OK AND SIM_RUN, PT := T#3s); 
+BATCH_T3 (IN := (BATCH_STEP = 4) AND SIM_RUN, PT := T#60s);            
+
+IF ESD_ACT OR NOT ZIC102_AUTO THEN
+    BATCH_STEP := 0;
+ELSIF SIM_RUN THEN
+    CASE BATCH_STEP OF
+    0:  
+        ZIC102_SP := 0.0;
+        IF LINE_ON AND RAW_READY THEN
+            BATCH_STEP := 1;
+        END_IF;
+
+    1:  
+        ZIC102_SP := 0.0;
+        IF NOT (LINE_ON AND RAW_READY) THEN
+            BATCH_STEP := 0;
+        ELSIF LT106_PV &gt;= C_LT_FULL THEN
+            BATCH_STEP := 4;
+        ELSE
+            BATCH_DV := (C_LT_FULL - LT106_PV) / 100.0 * C_TK_M3;            
+            BATCH_VS := C_TK_M3 / 100.0 * (DT105_SP * C_LT_FULL - DT105_PV * LT106_PV
+                        - 1000.0 * (C_LT_FULL - LT106_PV)) / (C_RHO_SOLID - 1000.0); 
+            IF BATCH_VS &lt; 0.0      THEN BATCH_VS := 0.0;      END_IF;
+            IF BATCH_VS &gt; BATCH_DV THEN BATCH_VS := BATCH_DV; END_IF;
+            WATER_NEED := BATCH_DV - BATCH_VS;                                 
+            WATER_TOT  := 0.0;
+            IF WATER_NEED &gt; 0.5 THEN
+                ZIC102_SP  := WATER_SP;
+                BATCH_STEP := 2;
+            ELSE
+                BATCH_STEP := 3;
+            END_IF;
+        END_IF;
+
+    2: 
+        IF ZIC102_SP &lt; 0.5 THEN ZIC102_SP := 0.5; END_IF;
+        WATER_SP := ZIC102_SP;
+        IF NOT (LINE_ON AND RAW_READY) THEN
+            ZIC102_SP  := 0.0;
+            BATCH_STEP := 0;
+        ELSIF LT106_PV &gt;= C_LT_FULL THEN
+            ZIC102_SP  := 0.0;
+            BATCH_STEP := 4;
+        ELSIF WATER_TOT &gt;= WATER_NEED - C_WATER_PRE THEN
+            ZIC102_SP  := 0.0;
+            BATCH_STEP := 3;
+        END_IF;
+
+    3:  
+        ZIC102_SP := 0.0;
+        IF NOT (LINE_ON AND RAW_READY) THEN
+            BATCH_STEP := 0;
+        ELSIF LT106_PV &gt;= C_LT_FULL THEN
+            IF WATER_NEED &gt; 0.5 THEN
+                C_WATER_PRE := C_WATER_PRE + 0.5 * (WATER_TOT - WATER_NEED);
+                IF C_WATER_PRE &lt; 0.0  THEN C_WATER_PRE := 0.0;  END_IF;
+                IF C_WATER_PRE &gt; 10.0 THEN C_WATER_PRE := 10.0; END_IF;
+            END_IF;
+            BATCH_STEP := 4;
+        END_IF;
+
+    4:  
+        ZIC102_SP := 0.0;
+        IF BATCH_T1.Q AND BATCH_T2.Q AND KILN_READY THEN
+            BATCH_STEP := 5;
+        END_IF;
+
+    5:  
+        ZIC102_SP := 0.0;
+        IF LT106_PV &lt;= C_LT_EMPTY THEN
+            BATCH_NO   := BATCH_NO + 1;
+            BATCH_STEP := 1;
+        END_IF;
+
+    ELSE
+        BATCH_STEP := 0;
+    END_CASE;
+END_IF;
+
+BATCH_ALM := (BATCH_STEP = 4) AND BATCH_T3.Q AND NOT DT_OK;
+
+</STSource>
+	</program>
+	<animationTable name="Table" location="" version="1.0" dateTime="date_and_time#2026-11-28-15:11:6" ExtStringAnim="0" ExtStringAnimLen="100" PouOwner="Project">
+		<elementDescription displayBase="4" name="BATCH_STEP"></elementDescription>
+		<elementDescription displayBase="4" name="KILN_STEP"></elementDescription>
+		<elementDescription displayBase="4" name="BATCH_NO"></elementDescription>
+		<elementDescription displayBase="4" name="LT106_PV"></elementDescription>
+		<elementDescription displayBase="4" name="DT105_PV"></elementDescription>
+		<elementDescription displayBase="4" name="TT111_PV"></elementDescription>
+		<elementDescription displayBase="4" name="ZIC102_SP"></elementDescription>
+		<elementDescription displayBase="4" name="ZT102_PV"></elementDescription>
+		<elementDescription displayBase="4" name="WATER_TOT"></elementDescription>
+		<elementDescription displayBase="4" name="WATER_NEED"></elementDescription>
+		<elementDescription displayBase="4" name="C_WATER_PRE"></elementDescription>
+		<elementDescription displayBase="4" name="ZIC102_AUTO"></elementDescription>
+		<elementDescription displayBase="4" name="KILN_READY"></elementDescription>
+		<elementDescription displayBase="4" name="ALARM_ANY"></elementDescription>
+		<elementDescription displayBase="4" name="M102_RUN"></elementDescription>
+		<elementDescription displayBase="4" name="BM101_RUN"></elementDescription>
+		<elementDescription displayBase="4" name="WF101A_RUN"></elementDescription>
+		<elementDescription displayBase="4" name="TT111_PV"></elementDescription>
+		<elementDescription displayBase="4" name="SIM_RUN"></elementDescription>
+		<elementDescription displayBase="4" name="WM101_RUN"></elementDescription>
+	</animationTable>
+	<IOScreen version="V1.0">
+		<screen name="S1_PROCESS" screenX="1280" screenY="720" BKColor="-1" valScreen="0" location="" creationDate="22/11/2026 - 21:00:55" modificationDate="27/11/2026 - 22:11:54" customInfos="" isPattern="0" valPattern="0">
+			<object objectID="11" description="(8,922,715,1276),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="11" description="(8,0,715,923),(0,1,0),(11,0,14935011)"></object>
+			<object objectID="10" description="(643,117,643,258),(0,5,8421504),3"></object>
+			<object objectID="10" description="(643,129,643,270),(0,3,255),3">
+				<varAnim name="FLOW_CL_OUT" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(643,259,643,400),(0,5,8421504),3"></object>
+			<object objectID="10" description="(643,259,643,400),(0,3,255),3">
+				<varAnim name="FLOW_CL_OUT" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(575,427,636,427),(0,5,8421504),4"></object>
+			<object objectID="10" description="(577,427,638,427),(0,3,33023),4">
+				<varAnim name="FCV109_OPN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="2" description="(167,434,392,434),3"></object>
+			<object objectID="10" description="(167,434,392,434),(0,8,0),1"></object>
+			<object objectID="10" description="(167,434,392,434),(0,6,8421504),1"></object>
+			<object objectID="10" description="(167,434,392,434),(0,4,12632256),1"></object>
+			<object objectID="2" description="(166,129,167,434),3"></object>
+			<object objectID="10" description="(166,129,167,434),(0,8,0),1"></object>
+			<object objectID="10" description="(166,129,167,434),(0,6,8421504),1"></object>
+			<object objectID="10" description="(166,129,167,434),(0,4,12632256),1"></object>
+			<object objectID="10" description="(592,782,592,860),(0,5,8421504),4"></object>
+			<object objectID="10" description="(447,860,592,861),(0,5,8421504),4"></object>
+			<object objectID="10" description="(311,315,417,315),(0,5,8421504),4"></object>
+			<object objectID="15" description="(23,256,113,725),(5,1,0),(10,0,0),|Wet Cement Production¤¤Level 1|Courier New|,(22,1,0,0,0,0,0)"></object>
+			<object objectID="10" description="(166,128,166,434),(0,3,16711680),3">
+				<varAnim name="WATER_FLOW" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="2" description="(127,188,179,238),12"></object>
+			<object objectID="12" description="(153,188,179,237),(0,1,0),(11,0,8421376)"></object>
+			<object objectID="12" description="(160,205,175,222),(0,1,0),(11,0,65280)">
+				<varAnim name="FCV102_OPEN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(160,205,175,222),(0,1,0),(11,0,255)">
+				<varAnim name="FCV102_OPEN" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="11" description="(139,207,154,218),(0,1,0),(11,0,0)"></object>
+			<object objectID="11" description="(153,229,179,238),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="11" description="(153,188,179,197),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="13" description="(127,213,142,237),(0,1,0),(11,0,8421504),2"></object>
+			<object objectID="13" description="(127,188,142,212),(0,1,0),(11,0,8421504),4"></object>
+			<object objectID="10" description="(127,211,142,211),(0,1,8421504),4"></object>
+			<object objectID="11" description="(149,200,154,224),(0,1,0),(11,0,8421376)"></object>
+			<object objectID="11" description="(172,212,175,212),(0,1,0),(10,0,0)"></object>
+			<object objectID="13" description="(165,212,172,218),(0,1,16777215),(10,0,0),3"></object>
+			<object objectID="10" description="(166,434,381,434),(0,3,16711680),4">
+				<varAnim name="WATER_FLOW" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(332,126,332,333),(0,5,8421504),3"></object>
+			<object objectID="2" description="(280,269,357,364),3"></object>
+			<object objectID="14" description="(280,269,345,364),(0,1,0),(11,0,12632256),5:(269,280;316,345;316,341;364,280;269,280;),0"></object>
+			<object objectID="11" description="(315,294,357,338),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="2" description="(325,306,345,325),4"></object>
+			<object objectID="14" description="(325,306,345,325),(0,1,0),(11,0,8421504),4:(306,345;325,345;325,325;306,345;),0"></object>
+			<object objectID="11" description="(325,306,345,325),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="11" description="(327,308,345,325),(0,1,0),(11,0,32768)">
+				<varAnim name="CR101_RUN" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="11" description="(327,308,345,325),(0,1,0),(11,0,65280)">
+				<varAnim name="CR101_RUN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(417,126,417,369),(0,5,8421504),3"></object>
+			<object objectID="10" description="(417,477,417,821),(0,5,8421504),3"></object>
+			<object objectID="2" description="(381,371,453,491),2"></object>
+			<object objectID="11" description="(404,371,433,491),(0,1,0),(11,1,12632256)"></object>
+			<object objectID="11" description="(381,387,453,472),(0,1,0),(11,1,14145495)"></object>
+			<object objectID="14" description="(573,398,672,788),(0,1,0),(11,0,14145495),5:(788,629;788,573;398,621;398,672;788,624;),0"></object>
+			<object objectID="14" description="(571,690,645,708),(0,1,0),(11,0,12632256),5:(690,577;690,645;708,643;708,571;690,577;),0"></object>
+			<object objectID="14" description="(576,652,650,670),(0,1,0),(11,0,12632256),5:(652,582;652,650;670,648;670,576;652,582;),0"></object>
+			<object objectID="14" description="(591,513,665,531),(0,1,0),(11,0,12632256),5:(513,597;513,665;531,663;531,591;513,597;),0"></object>
+			<object objectID="14" description="(644,503,678,542),(0,1,0),(11,0,12632256),5:(503,678;522,644;522,646;542,678;503,678;),0"></object>
+			<object objectID="14" description="(631,642,665,681),(0,1,0),(11,0,12632256),5:(642,665;661,631;661,633;681,665;642,665;),0"></object>
+			<object objectID="11" description="(613,182,677,334),(0,1,16776960),(3,1,14145495)"></object>
+			<object objectID="10" description="(574,128,574,426),(0,5,8421504),3"></object>
+			<object objectID="10" description="(166,589,166,759),(0,5,8421504),3"></object>
+			<object objectID="10" description="(167,589,352,589),(0,5,8421504),4"></object>
+			<object objectID="2" description="(147,637,185,738),29"></object>
+			<object objectID="13" description="(147,637,167,648),(5,1,0),(11,0,12632256),4"></object>
+			<object objectID="13" description="(165,637,185,648),(5,1,0),(11,0,12632256),1"></object>
+			<object objectID="13" description="(165,727,185,738),(5,1,0),(11,0,12632256),3"></object>
+			<object objectID="13" description="(147,727,167,738),(5,1,0),(11,0,12632256),2"></object>
+			<object objectID="11" description="(148,646,185,731),(5,1,0),(11,0,12632256)"></object>
+			<object objectID="13" description="(147,637,167,648),(0,1,0),(10,0,12632256),4"></object>
+			<object objectID="13" description="(165,637,185,648),(0,1,0),(10,0,12632256),1"></object>
+			<object objectID="13" description="(147,727,167,738),(0,1,0),(10,0,12632256),2"></object>
+			<object objectID="13" description="(165,727,185,738),(0,1,0),(10,0,12632256),3"></object>
+			<object objectID="10" description="(183,646,183,729),(0,1,0),3"></object>
+			<object objectID="10" description="(148,648,148,729),(0,1,0),3"></object>
+			<object objectID="12" description="(152,654,165,661),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(152,662,165,669),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(152,671,165,678),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(152,679,165,686),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(152,688,165,695),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(152,696,165,703),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(152,704,165,711),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(152,713,165,720),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(152,640,180,655),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="10" description="(155,646,175,646),(0,3,12632256),4">
+				<varAnim name="WF102_BLINK" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(166,641,166,651),(0,3,12632256),3">
+				<varAnim name="WF102_BLINK" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(159,642,175,650),(0,2,12632256),3">
+				<varAnim name="WF102_BLINK" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(158,642,174,650),(0,2,12632256),2">
+				<varAnim name="WF102_BLINK" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(152,722,180,737),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="10" description="(155,729,175,729),(0,3,12632256),4">
+				<varAnim name="WF102_BLINK" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(166,723,166,733),(0,3,12632256),3">
+				<varAnim name="WF102_BLINK" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(159,725,175,733),(0,2,12632256),3">
+				<varAnim name="WF102_BLINK" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(158,725,174,733),(0,2,12632256),2">
+				<varAnim name="WF102_BLINK" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(153,304,165,304),(0,3,0),4"></object>
+			<object objectID="2" description="(185,172,216,250),6"></object>
+			<object objectID="11" description="(185,172,216,250),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(188,177,210,177),(0,1,8421504),3"></object>
+			<object objectID="10" description="(189,177,189,247),(0,1,8421504),3"></object>
+			<object objectID="14" description="(189,175,210,245),(0,1,16777215),(10,0,16777215),3:(245,189;245,210;175,210;),0"></object>
+			<object objectID="15" description="(191,177,210,226),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="FCV102_POS_PCT" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(191,226,210,245),(0,1,0),(11,0,0),|%|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="10" description="(306,197,318,197),(0,3,0),4"></object>
+			<object objectID="2" description="(270,90,301,158),6"></object>
+			<object objectID="11" description="(270,90,301,158),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(273,94,295,94),(0,1,8421504),3"></object>
+			<object objectID="10" description="(274,94,274,154),(0,1,8421504),3"></object>
+			<object objectID="14" description="(274,94,295,154),(0,1,16777215),(10,0,16777215),3:(154,274;154,295;94,295;),0"></object>
+			<object objectID="15" description="(276,94,295,130),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="WIT101A_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(276,130,295,152),(0,1,0),(11,0,0),|t/h|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="10" description="(435,197,447,197),(0,3,0),2"></object>
+			<object objectID="2" description="(398,149,437,250),29"></object>
+			<object objectID="13" description="(398,149,418,160),(5,1,0),(11,0,12632256),4"></object>
+			<object objectID="13" description="(417,149,437,160),(5,1,0),(11,0,12632256),1"></object>
+			<object objectID="13" description="(417,239,437,250),(5,1,0),(11,0,12632256),3"></object>
+			<object objectID="13" description="(398,239,418,250),(5,1,0),(11,0,12632256),2"></object>
+			<object objectID="11" description="(399,158,436,243),(5,1,0),(11,0,12632256)"></object>
+			<object objectID="13" description="(398,149,418,160),(0,1,0),(10,0,12632256),4"></object>
+			<object objectID="13" description="(417,149,437,160),(0,1,0),(10,0,12632256),1"></object>
+			<object objectID="13" description="(398,239,418,250),(0,1,0),(10,0,12632256),2"></object>
+			<object objectID="13" description="(417,239,437,250),(0,1,0),(10,0,12632256),3"></object>
+			<object objectID="10" description="(435,159,435,242),(0,1,0),3"></object>
+			<object objectID="10" description="(399,160,399,241),(0,1,0),3"></object>
+			<object objectID="12" description="(403,166,416,173),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(403,175,416,182),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(403,183,416,190),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(403,192,416,199),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(403,200,416,207),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(403,208,416,215),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(403,216,416,223),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(403,225,416,232),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(404,152,432,167),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="10" description="(407,158,427,158),(0,3,12632256),4">
+				<varAnim name="WF101B_BLINK" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(417,153,417,163),(0,3,12632256),3">
+				<varAnim name="WF101B_BLINK" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(410,155,426,163),(0,2,12632256),3">
+				<varAnim name="WF101B_BLINK" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(409,155,425,163),(0,2,12632256),2">
+				<varAnim name="WF101B_BLINK" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(404,234,432,249),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="10" description="(407,240,427,240),(0,3,12632256),4">
+				<varAnim name="WF101B_BLINK" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(417,235,417,245),(0,3,12632256),3">
+				<varAnim name="WF101B_BLINK" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(410,236,426,244),(0,2,12632256),3">
+				<varAnim name="WF101B_BLINK" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(409,236,425,244),(0,2,12632256),2">
+				<varAnim name="WF101B_BLINK" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="2" description="(462,63,493,135),6"></object>
+			<object objectID="11" description="(462,63,493,135),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(468,69,490,69),(0,1,8421504),1"></object>
+			<object objectID="10" description="(489,67,489,131),(0,1,8421504),1"></object>
+			<object objectID="14" description="(468,67,489,131),(0,1,16777215),(10,0,16777215),3:(129,489;131,468;67,468;),0"></object>
+			<object objectID="15" description="(468,67,487,106),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="WIT101B_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(468,106,487,129),(0,1,0),(11,0,0),|t/h|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="10" description="(183,665,195,665),(0,3,0),3"></object>
+			<object objectID="2" description="(249,621,280,709),6"></object>
+			<object objectID="11" description="(249,621,280,709),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(255,627,277,627),(0,1,8421504),1"></object>
+			<object objectID="10" description="(276,627,276,705),(0,1,8421504),1"></object>
+			<object objectID="14" description="(255,625,276,703),(0,1,16777215),(10,0,16777215),3:(703,276;703,255;625,255;),0"></object>
+			<object objectID="15" description="(255,627,274,673),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="WIT104_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(255,673,274,703),(0,1,0),(11,0,0),|t/h|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="10" description="(452,779,452,817),(0,3,0),3"></object>
+			<object objectID="12" description="(340,733,389,784),(0,2,0),(11,0,16777215)"></object>
+			<object objectID="10" description="(364,784,364,818),(0,3,0),1"></object>
+			<object objectID="15" description="(346,742,397,775),(5,1,16579836),(10,0,0),|LT¤¤106|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="12" description="(428,726,477,777),(0,2,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(435,735,486,768),(5,1,16579836),(10,0,0),|DT¤¤105|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="12" description="(196,640,245,691),(0,2,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(203,649,254,682),(5,1,16579836),(10,0,0),|WIT¤¤104|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="12" description="(108,279,157,330),(0,2,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(113,287,164,320),(5,1,16579836),(10,0,0),|FT¤¤102|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="12" description="(257,172,306,223),(0,2,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(261,170,312,226),(5,1,16579836),(10,0,0),|WIT¤¤101A|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="12" description="(446,172,495,223),(0,2,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(450,170,501,226),(5,1,16579836),(10,0,0),|WIT¤¤101B|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="10" description="(628,757,640,757),(0,3,0),2"></object>
+			<object objectID="12" description="(640,732,689,783),(0,2,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(645,740,696,773),(5,1,16579836),(10,0,0),|M¤¤102|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="10" description="(588,565,600,565),(0,3,0),4"></object>
+			<object objectID="12" description="(539,540,588,591),(0,2,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(543,548,594,581),(5,1,16579836),(10,0,0),|ST¤¤111|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="2" description="(535,596,566,671),6"></object>
+			<object objectID="11" description="(535,596,566,671),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(541,601,563,601),(0,1,8421504),1"></object>
+			<object objectID="10" description="(562,601,562,668),(0,1,8421504),1"></object>
+			<object objectID="14" description="(541,599,562,666),(0,1,16777215),(10,0,16777215),3:(666,562;666,541;599,541;),0"></object>
+			<object objectID="15" description="(541,601,560,640),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="ST111_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(541,641,560,666),(0,1,0),(11,0,0),|rpm|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="10" description="(601,462,613,462),(0,3,0),4"></object>
+			<object objectID="12" description="(552,437,601,488),(0,2,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(556,445,607,478),(5,1,16579836),(10,0,0),|TT¤¤111|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="2" description="(512,411,543,501),6"></object>
+			<object objectID="11" description="(512,411,543,501),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(518,417,540,417),(0,1,8421504),1"></object>
+			<object objectID="10" description="(539,417,539,497),(0,1,8421504),1"></object>
+			<object objectID="14" description="(518,415,539,495),(0,1,16777215),(10,0,16777215),3:(495,539;495,518;415,518;),0"></object>
+			<object objectID="15" description="(518,418,537,465),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="TT111_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(518,465,537,495),(0,1,0),(11,0,0),|°C|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="15" description="(398,400,443,462),(5,1,16579836),(10,0,0),|WM¤¤101|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="12" description="(458,620,473,637),(0,1,0),(11,0,65280)">
+				<varAnim name="BM101_RUN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(458,620,473,637),(0,1,0),(11,0,255)">
+				<varAnim name="BM101_RUN" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,255)"></varAnim>
+			</object>
+			<object objectID="12" description="(434,444,449,461),(0,1,0),(11,0,65280)">
+				<varAnim name="WM101_RUN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(434,444,449,461),(0,1,0),(11,0,255)">
+				<varAnim name="WM101_RUN" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,255)"></varAnim>
+			</object>
+			<object objectID="15" description="(684,507,717,696),(5,1,16579836),(10,0,0),|K-101 Rotary Kiln|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="15" description="(626,226,675,287),(5,1,16579836),(10,0,0),|CL¤¤101|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="12" description="(656,306,671,323),(0,1,0),(11,0,65280)">
+				<varAnim name="CL101_RUN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(656,306,671,323),(0,1,0),(11,0,255)">
+				<varAnim name="CL101_RUN" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,255)"></varAnim>
+			</object>
+			<object objectID="12" description="(605,765,620,782),(0,1,0),(11,0,65280)">
+				<varAnim name="M102_RUN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(605,765,620,782),(0,1,0),(11,0,255)">
+				<varAnim name="M102_RUN" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,255)"></varAnim>
+			</object>
+			<object objectID="2" description="(143,2,188,129),2"></object>
+			<object objectID="11" description="(144,2,188,99),(5,1,0),(11,0,8421504)"></object>
+			<object objectID="14" description="(143,95,186,129),(5,1,0),(11,0,8421504),4:(95,143;97,186;129,166;95,143;),0"></object>
+			<object objectID="15" description="(147,16,184,106),(5,1,0),(10,0,0),|Process Water|Courier New|,(9,0,0,0,0,0,16777215)"></object>
+			<object objectID="2" description="(309,2,354,129),2"></object>
+			<object objectID="11" description="(310,2,354,99),(5,1,0),(11,0,8421504)"></object>
+			<object objectID="14" description="(309,95,352,129),(5,1,0),(11,0,8421504),4:(95,309;97,352;129,332;95,309;),0"></object>
+			<object objectID="15" description="(313,16,350,106),(5,1,0),(10,0,0),|Hard Raw Components|Courier New|,(9,0,0,0,0,0,16777215)"></object>
+			<object objectID="2" description="(394,2,439,129),2"></object>
+			<object objectID="11" description="(395,2,439,99),(5,1,0),(11,0,8421504)"></object>
+			<object objectID="14" description="(394,95,437,129),(5,1,0),(11,0,8421504),4:(95,394;97,437;129,417;95,394;),0"></object>
+			<object objectID="15" description="(398,16,435,106),(5,1,0),(10,0,0),|Soft Raw Components|Courier New|,(9,0,0,0,0,0,16777215)"></object>
+			<object objectID="2" description="(551,2,596,129),2"></object>
+			<object objectID="11" description="(552,2,596,99),(5,1,0),(11,0,8421504)"></object>
+			<object objectID="14" description="(551,95,594,129),(5,1,0),(11,0,8421504),4:(95,551;97,594;129,574;95,551;),0"></object>
+			<object objectID="15" description="(563,35,584,125),(5,1,0),(10,0,0),|Fuel|Courier New|,(9,0,0,0,0,0,16777215)"></object>
+			<object objectID="2" description="(620,2,665,129),2"></object>
+			<object objectID="11" description="(621,32,665,129),(5,1,0),(11,0,8421504)"></object>
+			<object objectID="14" description="(620,2,663,36),(5,1,0),(11,0,8421504),4:(36,620;34,663;2,643;36,620;),0"></object>
+			<object objectID="15" description="(632,42,653,118),(5,1,0),(10,0,0),|Clinker|Courier New|,(9,0,0,0,0,0,16777215)"></object>
+			<object objectID="2" description="(143,758,191,914),2"></object>
+			<object objectID="11" description="(144,794,191,914),(5,1,0),(11,0,8421504)"></object>
+			<object objectID="14" description="(143,758,189,799),(5,1,0),(11,0,8421504),4:(799,143;797,189;758,167;799,143;),0"></object>
+			<object objectID="15" description="(151,798,194,920),(5,1,0),(10,0,0),|Iron-bearing ¤¤additive|Courier New|,(9,0,0,0,0,0,16777215)"></object>
+			<object objectID="15" description="(18,924,50,1270),(5,1,0),(10,0,16711680),|CONTROL PANEL|Courier New|,(20,1,0,0,0,0,0)"></object>
+			<object objectID="18" description="(92,996,133,1074),(-1,0,0,2),|START|">
+				<varPilot name="SIM_START_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="18" description="(92,1087,133,1165),(-1,0,0,2),|STOP|">
+				<varPilot name="SIM_STOP_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="18" description="(92,1177,133,1255),(-1,0,0,2),|RESET|">
+				<varPilot name="SIM_RESET_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="12" description="(100,943,127,971),(0,1,0),(11,0,255)">
+				<varAnim name="SIM_RUN" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(100,943,127,971),(0,1,0),(11,0,65280)">
+				<varAnim name="SIM_RUN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(143,1012,173,1204),(5,1,0),(10,0,0),|PRODUCTION LINE|Courier New|,(12,1,0,0,0,0,0)"></object>
+			<object objectID="18" description="(168,996,209,1114),(-1,0,0,2),|LINE START|">
+				<varPilot name="LINE_START_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="18" description="(168,1134,209,1252),(-1,0,0,2),|LINE STOP|">
+				<varPilot name="LINE_STOP_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="12" description="(176,943,203,971),(0,1,0),(11,0,255)">
+				<varAnim name="LINE_ON" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(176,943,203,971),(0,1,0),(11,0,65280)">
+				<varAnim name="LINE_ON" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(397,969,427,1054),(5,1,0),(10,0,0),|MIXER|Courier New|,(12,1,0,0,0,0,0)"></object>
+			<object objectID="18" description="(393,1071,425,1157),(-1,0,0,2),|START|">
+				<varPilot name="M101_START_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="18" description="(393,1167,426,1251),(-1,0,0,2),|STOP|">
+				<varPilot name="M101_STOP_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="12" description="(395,935,422,963),(0,1,0),(11,0,255)"></object>
+			<object objectID="12" description="(395,935,422,963),(0,1,0),(11,0,65280)">
+				<varAnim name="M101_RUN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(525,936,546,1114),(5,1,0),(10,0,0),|Solids feed|Courier New|,(9,1,0,0,0,0,0)"></object>
+			<object objectID="19" description="(523,1106,549,1198),(-1,1,0,0)">
+				<varPilot name="SOL_IN_TPH" typeName="REAL" description="Pilot:|20.0|120.0|"></varPilot>
+			</object>
+			<object objectID="15" description="(524,1203,546,1245),(5,1,0),(10,0,0),|t/h|Courier New|,(9,1,0,0,0,0,0)"></object>
+			<object objectID="15" description="(502,934,532,1098),(5,1,0),(10,0,0),|Kiln consumption|Courier New|,(9,1,0,0,0,0,0)"></object>
+			<object objectID="19" description="(498,1106,524,1198),(-1,1,0,0)">
+				<varPilot name="KILN_Q_SP" typeName="REAL" description="Pilot:|20.0|120.0|"></varPilot>
+			</object>
+			<object objectID="15" description="(499,1202,521,1244),(5,1,0),(10,0,0),|m3/h|Courier New|,(9,1,0,0,0,0,0)"></object>
+			<object objectID="15" description="(554,969,580,1236),(5,1,0),(10,0,0),|REGULATOR ZIC-102|Courier New|,(12,1,0,0,0,0,0)"></object>
+			<object objectID="11" description="(577,1028,624,1136),(0,1,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(580,1055,598,1117),(5,1,0),(10,0,0),|PV.mm|Courier New|,(9,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(599,1041,617,1127),(5,1,0),(10,0,0),||Courier New|,(9,0,1,0,0,0,0)">
+				<varAnim name="ZT102_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="11" description="(578,1156,625,1259),(0,1,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(579,1181,597,1243),(5,1,0),(10,0,0),|OUT.V|Courier New|,(9,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(598,1164,616,1253),(5,1,0),(10,0,0),||Courier New|,(9,0,1,0,0,0,0)">
+				<varAnim name="ZIC102_OUT" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(68,1015,98,1207),(5,1,0),(10,0,0),|SYSTEM RUN|Courier New|,(12,1,0,0,0,0,0)"></object>
+			<object objectID="18" description="(635,956,675,1079),(-1,0,0,2),|E-STOP|">
+				<varPilot name="ESD_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="18" description="(635,1119,675,1242),(-1,0,0,2),|E-STOP RESET|">
+				<varPilot name="ESD_RESET_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="2" description="(486,699,517,802),6"></object>
+			<object objectID="11" description="(486,699,517,802),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(489,706,511,706),(0,1,8421504),3"></object>
+			<object objectID="10" description="(490,706,490,797),(0,1,8421504),3"></object>
+			<object objectID="14" description="(490,704,511,795),(0,1,16777215),(10,0,16777215),3:(795,490;795,511;704,511;),0"></object>
+			<object objectID="15" description="(492,708,511,758),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="DT105_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(492,756,511,795),(0,1,0),(11,0,0),|kg/m3|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="15" description="(682,991,712,1148),(5,1,0),(10,0,0),|COMMON ALARM|Courier New|,(12,1,0,0,0,0,0)"></object>
+			<object objectID="12" description="(680,1157,707,1185),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="12" description="(680,1157,707,1185),(0,1,0),(11,0,255)">
+				<varAnim name="ALARM_BLINK" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(107,179,158,248),(5,1,16579836),(10,0,0),|FCV-102|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="15" description="(512,179,563,248),(5,1,16579836),(10,0,0),|FCV-109|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="15" description="(260,283,311,352),(5,1,16579836),(10,0,0),|CR-101|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="10" description="(332,129,332,290),(0,2,7067861),3">
+				<varAnim name="WF101A_RUN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="2" description="(313,149,350,250),29"></object>
+			<object objectID="13" description="(313,149,333,160),(5,1,0),(11,0,12632256),4"></object>
+			<object objectID="13" description="(330,149,350,160),(5,1,0),(11,0,12632256),1"></object>
+			<object objectID="13" description="(330,239,350,250),(5,1,0),(11,0,12632256),3"></object>
+			<object objectID="13" description="(313,239,333,250),(5,1,0),(11,0,12632256),2"></object>
+			<object objectID="11" description="(313,157,350,242),(5,1,0),(11,0,12632256)"></object>
+			<object objectID="13" description="(313,149,333,160),(0,1,0),(10,0,12632256),4"></object>
+			<object objectID="13" description="(330,149,350,160),(0,1,0),(10,0,12632256),1"></object>
+			<object objectID="13" description="(313,239,333,250),(0,1,0),(10,0,12632256),2"></object>
+			<object objectID="13" description="(330,239,350,250),(0,1,0),(10,0,12632256),3"></object>
+			<object objectID="10" description="(349,158,349,241),(0,1,0),3"></object>
+			<object objectID="10" description="(313,160,313,241),(0,1,0),3"></object>
+			<object objectID="12" description="(317,166,330,173),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(317,174,330,181),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(317,182,330,189),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(317,191,330,198),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(317,199,330,206),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(317,208,330,215),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(317,216,330,223),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(317,225,330,232),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(317,152,345,167),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="10" description="(321,158,341,158),(0,3,12632256),4">
+				<varAnim name="WF101A_BLINK" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(331,153,331,163),(0,3,12632256),3">
+				<varAnim name="WF101A_BLINK" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(325,155,341,163),(0,2,12632256),3">
+				<varAnim name="WF101A_BLINK" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(323,155,339,163),(0,2,12632256),2">
+				<varAnim name="WF101A_BLINK" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(317,234,345,249),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="10" description="(321,240,341,240),(0,3,12632256),4">
+				<varAnim name="WF101A_BLINK" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(331,235,331,245),(0,3,12632256),3">
+				<varAnim name="WF101A_BLINK" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(325,237,341,245),(0,2,12632256),3">
+				<varAnim name="WF101A_BLINK" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(323,237,339,245),(0,2,12632256),2">
+				<varAnim name="WF101A_BLINK" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(357,315,417,316),(0,2,2610136),4">
+				<varAnim name="FLOW_HARD2" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(417,250,417,317),(0,2,7067861),3">
+				<varAnim name="WF101B_RUN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(417,302,417,369),(0,2,7067861),3">
+				<varAnim name="FLOW_RAW" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(416,492,417,673),(0,3,16512),3">
+				<varAnim name="FLOW_WM_BM" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="2" description="(349,522,480,670),2"></object>
+			<object objectID="11" description="(392,522,444,670),(0,1,0),(11,1,12632256)"></object>
+			<object objectID="11" description="(349,542,480,646),(0,1,0),(11,1,14145495)"></object>
+			<object objectID="15" description="(400,554,449,631),(5,1,16579836),(10,0,0),|BM¤¤101|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="10" description="(417,676,417,816),(0,3,16512),1">
+				<varAnim name="FLOW_BM_TK" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(592,790,592,862),(0,3,16512),1">
+				<varAnim name="FLOW_TK_KILN" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(550,861,591,861),(0,3,16512),4">
+				<varAnim name="FLOW_TK_KILN" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(574,129,574,427),(0,3,33023),3">
+				<varAnim name="FCV109_OPN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="2" description="(533,188,586,238),12"></object>
+			<object objectID="12" description="(560,188,586,237),(0,1,0),(11,0,8421376)"></object>
+			<object objectID="12" description="(566,205,581,222),(0,1,0),(11,0,255)">
+				<varAnim name="FCV109_OPN" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="11" description="(545,207,560,218),(0,1,0),(11,0,0)"></object>
+			<object objectID="11" description="(560,229,586,238),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="11" description="(560,188,586,197),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="13" description="(533,213,548,237),(0,1,0),(11,0,8421504),2"></object>
+			<object objectID="13" description="(533,188,548,212),(0,1,0),(11,0,8421504),4"></object>
+			<object objectID="10" description="(533,211,548,211),(0,1,8421504),4"></object>
+			<object objectID="11" description="(556,200,561,224),(0,1,0),(11,0,8421376)"></object>
+			<object objectID="11" description="(578,212,581,212),(0,1,0),(10,0,0)"></object>
+			<object objectID="12" description="(566,205,581,222),(0,1,0),(11,0,65280)">
+				<varAnim name="FCV109_OPN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="13" description="(572,212,579,218),(0,1,16777215),(10,0,0),3"></object>
+			<object objectID="10" description="(165,590,348,590),(0,2,2610136),4">
+				<varAnim name="WF102_RUN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(167,592,167,635),(0,2,7067861),3">
+				<varAnim name="WF102_RUN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="11" description="(576,930,623,1010),(0,1,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(580,943,598,1005),(5,1,0),(10,0,0),|SP.mm|Courier New|,(9,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(599,941,617,1003),(5,1,0),(10,0,0),||Courier New|,(9,0,1,0,0,0,0)">
+				<varAnim name="ZIC102_SP" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="17" description="(15,13,63,157),(1,2,255,1)"></object>
+			<object objectID="12" description="(288,836,337,887),(0,2,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(292,844,343,877),(5,1,16579836),(10,0,0),|M¤¤101|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="2" description="(302,723,333,795),6"></object>
+			<object objectID="11" description="(302,723,333,795),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(305,728,327,728),(0,1,8421504),3"></object>
+			<object objectID="10" description="(306,728,306,792),(0,1,8421504),3"></object>
+			<object objectID="14" description="(306,726,327,790),(0,1,16777215),(10,0,16777215),3:(790,306;790,327;726,327;),0"></object>
+			<object objectID="15" description="(308,728,327,773),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="LT106_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(308,773,327,790),(0,1,0),(11,0,0),|%|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="2" description="(336,818,550,904),18"></object>
+			<object objectID="15" description="(478,831,527,892),(5,1,16579836),(10,0,0),|TK¤¤101|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="11" description="(344,818,523,904),(0,1,0),(11,1,8421376)"></object>
+			<object objectID="11" description="(350,823,517,899),(0,1,0),(11,1,12632256)"></object>
+			<object objectID="11" description="(356,824,509,899),(5,1,0),(11,0,33023)">
+				<varAnim name="LT106_PV" typeName="REAL" description="Anim:0,|-|-|,(4,0),(0,0),ba:1,|0.0|100.0|,|0.0|100.0|,33023"></varAnim>
+			</object>
+			<object objectID="13" description="(509,885,517,898),(5,1,0),(11,0,33023),3"></object>
+			<object objectID="13" description="(509,825,517,838),(5,1,0),(11,0,33023),1"></object>
+			<object objectID="11" description="(508,836,517,885),(5,1,0),(11,0,33023)"></object>
+			<object objectID="12" description="(527,894,527,896),(0,7,255),(10,0,0)"></object>
+			<object objectID="12" description="(536,875,536,876),(0,7,255),(10,0,0)"></object>
+			<object objectID="10" description="(533,861,545,861),(0,8,0),1"></object>
+			<object objectID="10" description="(533,861,545,861),(0,6,8421504),1"></object>
+			<object objectID="10" description="(533,861,545,861),(0,4,12632256),1"></object>
+			<object objectID="10" description="(533,861,545,861),(0,2,16777215),1"></object>
+			<object objectID="11" description="(545,854,550,868),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="11" description="(531,847,536,874),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="14" description="(524,832,531,890),(0,1,0),(11,0,0),5:(832,525;838,531;882,531;890,524;832,525;),0"></object>
+			<object objectID="11" description="(522,830,527,892),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="2" description="(336,833,449,889),10"></object>
+			<object objectID="12" description="(438,865,447,889),(0,1,0),(11,0,12632256)">
+				<varAnim name="MIX_TIMER" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(440,833,449,857),(0,1,0),(11,0,8421504)">
+				<varAnim name="MIX_TIMER" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(438,865,447,889),(0,1,0),(11,0,8421504)">
+				<varAnim name="MIX_TIMER" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(440,833,449,857),(0,1,0),(11,0,12632256)">
+				<varAnim name="MIX_TIMER" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="11" description="(336,858,440,864),(0,1,0),(11,0,0)"></object>
+			<object objectID="12" description="(438,856,447,866),(0,1,0),(11,0,0)"></object>
+			<object objectID="13" description="(443,883,447,886),(0,1,16777215),(10,0,0),3"></object>
+			<object objectID="10" description="(445,874,445,883),(0,1,16777215),4"></object>
+			<object objectID="13" description="(444,836,448,839),(0,1,16777215),(10,0,0),4"></object>
+			<object objectID="10" description="(443,839,443,848),(0,1,16777215),3"></object>
+			<object objectID="12" description="(231,943,258,971),(0,1,0),(11,0,65280)">
+				<varAnim name="KILN_READY" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(235,981,258,1088),(5,1,0),(10,0,0),|KILN READY|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="12" description="(230,1108,257,1136),(0,1,0),(11,0,65280)">
+				<varAnim name="RAW_READY" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(234,1146,257,1253),(5,1,0),(10,0,0),|RAW READY¤¤|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="11" description="(265,922,499,1276),(0,1,0),(10,0,12632256)"></object>
+			<object objectID="15" description="(271,1051,296,1146),(5,1,0),(10,0,0),|AUTO|Courier New|,(12,1,0,0,0,0,0)"></object>
+			<object objectID="11" description="(498,922,715,1276),(0,1,0),(10,0,12632256)"></object>
+			<object objectID="15" description="(323,1058,343,1137),(5,1,0),(10,0,0),|MANUAL¤¤|Courier New|,(12,1,0,0,0,0,0)"></object>
+			<object objectID="15" description="(428,969,448,1054),(5,1,0),(10,0,0),|FEED|Courier New|,(12,1,0,0,0,0,0)"></object>
+			<object objectID="15" description="(461,971,481,1056),(5,1,0),(10,0,0),|DISCHARGE|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="11" description="(265,922,319,1276),(0,1,0),(10,0,12632256)"></object>
+			<object objectID="12" description="(427,936,454,964),(0,1,0),(11,0,255)"></object>
+			<object objectID="12" description="(427,936,454,964),(0,1,0),(11,0,65280)">
+				<varAnim name="FEED_ON" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(460,936,487,964),(0,1,0),(11,0,255)"></object>
+			<object objectID="12" description="(460,936,487,964),(0,1,0),(11,0,65280)">
+				<varAnim name="KILN_FEED" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="18" description="(427,1071,459,1157),(-1,0,0,2),|START|">
+				<varPilot name="FEED_START_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="18" description="(427,1167,460,1251),(-1,0,0,2),|STOP|">
+				<varPilot name="FEED_STOP_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="18" description="(461,1071,493,1157),(-1,0,0,2),|START|">
+				<varPilot name="DISCH_START_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="18" description="(461,1166,494,1250),(-1,0,0,2),|STOP|">
+				<varPilot name="DISCH_STOP_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="15" description="(294,979,317,1086),(5,1,0),(10,0,0),|STEP|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="15" description="(294,1110,317,1217),(5,1,0),(10,0,0),|IDLE|Courier New|,(10,1,0,0,0,0,0)">
+				<varAnim name="BATCH_STEP" typeName="INT" description="Anim:5,|0|0|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(293,1110,316,1217),(5,1,0),(10,0,0),|CALC|Courier New|,(10,1,0,0,0,0,0)">
+				<varAnim name="BATCH_STEP" typeName="INT" description="Anim:5,|1|1|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(293,1112,316,1219),(5,1,0),(10,0,0),|WATER|Courier New|,(10,1,0,0,0,0,0)">
+				<varAnim name="BATCH_STEP" typeName="INT" description="Anim:5,|2|2|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(291,1108,314,1215),(5,1,0),(10,0,0),|SOLIDS|Courier New|,(10,1,0,0,0,0,0)">
+				<varAnim name="BATCH_STEP" typeName="INT" description="Anim:5,|3|3|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(291,1110,314,1217),(5,1,0),(10,0,0),|MIX|Courier New|,(10,1,0,0,0,0,0)">
+				<varAnim name="BATCH_STEP" typeName="INT" description="Anim:5,|4|4|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(291,1108,314,1215),(5,1,0),(10,0,0),|DISCHARGE|Courier New|,(10,1,0,0,0,0,0)">
+				<varAnim name="BATCH_STEP" typeName="INT" description="Anim:5,|5|5|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(363,968,393,1053),(5,1,0),(10,0,0),|WATER|Courier New|,(12,1,0,0,0,0,0)"></object>
+			<object objectID="12" description="(360,935,387,963),(0,1,0),(11,0,255)"></object>
+			<object objectID="18" description="(358,1071,390,1157),(-1,0,0,2),|START|">
+				<varPilot name="WATER_OPEN_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="18" description="(357,1167,390,1251),(-1,0,0,2),|STOP|">
+				<varPilot name="WATER_CLOSE_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="12" description="(360,935,387,963),(0,1,0),(11,0,65280)">
+				<varAnim name="FCV102_OPEN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(319,1138,346,1166),(0,1,0),(11,0,255)"></object>
+			<object objectID="12" description="(319,1138,346,1166),(0,1,0),(11,0,65280)">
+				<varAnim name="ZIC102_AUTO" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(267,1130,294,1158),(0,1,0),(11,0,255)"></object>
+			<object objectID="12" description="(267,1130,294,1158),(0,1,0),(11,0,65280)">
+				<varAnim name="ZIC102_AUTO" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="2" description="(117,333,148,414),6"></object>
+			<object objectID="11" description="(117,333,148,414),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(123,339,145,339),(0,1,8421504),3"></object>
+			<object objectID="10" description="(121,339,121,410),(0,1,8421504),3"></object>
+			<object objectID="14" description="(121,337,142,408),(0,1,16777215),(10,0,16777215),3:(408,121;408,142;337,142;),0"></object>
+			<object objectID="15" description="(123,336,142,382),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="FT102_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(123,385,142,409),(0,1,0),(11,0,0),|m3/h|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="18" description="(279,938,311,973),(-1,0,0,0),||">
+				<varPilot name="ZIC102_AUTO" typeName="EBOOL" description="Pilot:|0|1|"></varPilot>
+			</object>
+		</screen>
+		<screen name="S2_REGULATOR" screenX="1280" screenY="1024" BKColor="-1" valScreen="1" location="" creationDate="22/11/2026 - 21:01:19" modificationDate="26/11/2026 - 23:40:38" customInfos="" isPattern="0" valPattern="0">
+			<object objectID="11" description="(141,11,972,843),(0,1,0),(11,0,14935011)"></object>
+			<object objectID="2" description="(211,50,256,177),2"></object>
+			<object objectID="11" description="(212,50,256,147),(5,1,0),(11,0,8421504)"></object>
+			<object objectID="14" description="(211,143,254,177),(5,1,0),(11,0,8421504),4:(143,211;145,254;177,234;143,211;),0"></object>
+			<object objectID="11" description="(141,841,263,1159),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="15" description="(50,289,140,558),(5,1,0),(10,0,0),|Slurry Mixer¤¤Level 2|Courier New|,(22,1,0,0,0,0,0)"></object>
+			<object objectID="15" description="(217,52,254,160),(5,1,0),(10,0,0),|Solids Feed¤¤from BM-101|Courier New|,(9,0,0,0,0,0,16777215)"></object>
+			<object objectID="10" description="(234,533,234,597),(0,5,8421504),4"></object>
+			<object objectID="10" description="(234,417,234,514),(0,5,8421504),4"></object>
+			<object objectID="10" description="(234,418,282,418),(0,5,8421504),2"></object>
+			<object objectID="10" description="(235,235,283,235),(0,5,8421504),4"></object>
+			<object objectID="10" description="(234,175,234,235),(0,5,8421504),3"></object>
+			<object objectID="2" description="(268,156,686,505),3"></object>
+			<object objectID="11" description="(332,156,616,505),(0,1,12632256),(11,0,12632256)"></object>
+			<object objectID="12" description="(268,156,410,505),(0,1,12632256),(11,0,12632256)"></object>
+			<object objectID="12" description="(544,156,686,505),(0,1,12632256),(11,0,12632256)"></object>
+			<object objectID="12" description="(184,295,252,365),(0,3,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(195,308,235,351),(5,1,16777215),(10,0,0),|M¤¤101|Courier New|,(11,1,0,0,0,0,0)"></object>
+			<object objectID="12" description="(338,538,387,589),(0,2,0),(11,0,16777215)"></object>
+			<object objectID="10" description="(362,504,362,538),(0,2,0),4"></object>
+			<object objectID="15" description="(342,547,393,580),(5,1,16579836),(10,0,0),|LT¤¤106|Courier New|,(11,1,0,0,0,0,0)"></object>
+			<object objectID="10" description="(610,506,610,621),(0,5,8421504),4"></object>
+			<object objectID="12" description="(161,445,210,496),(0,2,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(165,454,209,487),(5,1,16777215),(10,0,0),|FT¤¤102|Courier New|,(11,1,0,0,0,0,0)"></object>
+			<object objectID="10" description="(208,470,232,470),(0,2,0),4"></object>
+			<object objectID="12" description="(430,72,479,123),(0,2,0),(11,0,16777215)"></object>
+			<object objectID="15" description="(434,81,485,114),(5,1,16579836),(10,0,0),|DT¤¤105|Courier New|,(11,1,0,0,0,0,0)"></object>
+			<object objectID="10" description="(455,122,455,156),(0,2,0),4"></object>
+			<object objectID="11" description="(201,920,230,1072),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="11" description="(424,842,947,1159),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="15" description="(148,931,180,1063),(5,1,0),(10,0,16711680),|FCV-102 SPOOL|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="11" description="(207,927,224,1066),(0,1,0),(11,0,16776960)">
+				<varAnim name="FCV102_POS_PCT" typeName="REAL" description="Anim:0,|-|-|,(4,0),(0,0),ba:3,|0.0|100.0|,|0.0|100.0|,0"></varAnim>
+			</object>
+			<object objectID="11" description="(237,842,425,1159),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="15" description="(243,932,275,1064),(5,1,0),(10,0,16711680),|EQUIPMENT|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="15" description="(265,854,297,986),(5,1,0),(10,0,16711680),|M_101 RUN|Courier New|,(10,1,0,0,0,0,0)"></object>
+			<object objectID="15" description="(426,934,458,1066),(5,1,0),(10,0,16711680),|ALARMS|Courier New|,(20,1,0,0,0,0,0)"></object>
+			<object objectID="15" description="(481,870,513,1086),(5,1,0),(10,0,16711680),|LT-106 LOW ≤ 5 %|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(511,871,543,1069),(5,1,0),(10,0,16711680),|LT-106 HIGH ≥ 98 %|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(541,871,573,1088),(5,1,0),(10,0,16711680),|DT-105 LOW &lt; 1400|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(570,870,602,1059),(5,1,0),(10,0,16711680),|DT-105 HIGH &gt; 1800|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(597,870,629,1083),(5,1,0),(10,0,16711680),|OUT at 5 V (SAT HI)|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(627,871,659,1077),(5,1,0),(10,0,16711680),|OUT at 0 V (SAT LO)|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(657,871,689,1039),(5,1,0),(10,0,16711680),|Valve &gt; 2.9 mm|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(686,870,718,1022),(5,1,0),(10,0,16711680),|Valve &lt; 0.1 mm|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(715,870,747,1038),(5,1,0),(10,0,16711680),|E-STOP ACTIVE|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(741,870,773,1002),(5,1,0),(10,0,16711680),|COMMON ALARM|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="12" description="(475,1101,502,1129),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="12" description="(475,1101,502,1129),(0,1,0),(11,0,255)">
+				<varAnim name="LT106_LO" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(504,1101,531,1129),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="12" description="(504,1101,531,1129),(0,1,0),(11,0,255)">
+				<varAnim name="LT106_HI" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(535,1101,562,1129),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="12" description="(535,1101,562,1129),(0,1,0),(11,0,255)">
+				<varAnim name="DT105_LO" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(565,1101,592,1129),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="12" description="(565,1101,592,1129),(0,1,0),(11,0,255)">
+				<varAnim name="DT105_HI" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(594,1101,621,1129),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="12" description="(594,1101,621,1129),(0,1,0),(11,0,255)">
+				<varAnim name="ZIC102_SAT_HI" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(623,1101,650,1129),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="12" description="(623,1101,650,1129),(0,1,0),(11,0,255)">
+				<varAnim name="ZIC102_SAT_LO" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(652,1101,679,1129),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="12" description="(652,1101,679,1129),(0,1,0),(11,0,255)">
+				<varAnim name="ZT102_HI" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(681,1101,708,1129),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="12" description="(681,1101,708,1129),(0,1,0),(11,0,255)">
+				<varAnim name="ZT102_LO" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(709,1101,736,1129),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="12" description="(709,1101,736,1129),(0,1,0),(11,0,255)">
+				<varAnim name="ESD_ACT" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(737,1101,764,1129),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="12" description="(737,1101,764,1129),(0,1,0),(11,0,255)">
+				<varAnim name="ALARM_BLINK" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="11" description="(772,842,972,1159),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="2" description="(252,268,617,391),10"></object>
+			<object objectID="12" description="(581,338,610,391),(0,1,0),(11,0,12632256)">
+				<varAnim name="MIX_TIMER" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(588,268,617,321),(0,1,0),(11,0,8421504)">
+				<varAnim name="MIX_TIMER" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(581,338,610,391),(0,1,0),(11,0,8421504)">
+				<varAnim name="MIX_TIMER" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(588,268,617,321),(0,1,0),(11,0,12632256)">
+				<varAnim name="MIX_TIMER" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="11" description="(252,323,588,336),(0,1,0),(11,0,0)"></object>
+			<object objectID="12" description="(581,319,610,341),(0,1,0),(11,0,0)"></object>
+			<object objectID="13" description="(598,378,611,385),(0,1,16777215),(10,0,0),3"></object>
+			<object objectID="10" description="(604,358,604,378),(0,1,16777215),4"></object>
+			<object objectID="13" description="(601,275,614,282),(0,1,16777215),(10,0,0),4"></object>
+			<object objectID="10" description="(598,281,598,301),(0,1,16777215),3"></object>
+			<object objectID="11" description="(693,11,972,842),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="11" description="(719,16,885,759),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="10" description="(970,14,970,841),(0,1,8421504),3"></object>
+			<object objectID="15" description="(697,314,716,568),(0,1,0),(10,0,0),|ZIC-102 PID|Arial|,(10,1,1,0,0,0,16711680)"></object>
+			<object objectID="10" description="(697,314,715,314),(0,1,16777215),3"></object>
+			<object objectID="10" description="(697,314,697,568),(0,1,16777215),3"></object>
+			<object objectID="15" description="(892,558,909,647),(0,1,0),(11,0,0),||Arial|,(9,0,1,0,0,0,16776960)">
+				<varAnim name="ZT102_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(908,561,908,647),(0,1,16777215),3"></object>
+			<object objectID="10" description="(892,644,909,644),(0,1,16777215),4"></object>
+			<object objectID="15" description="(916,558,933,647),(0,1,0),(11,0,0),||Arial|,(9,0,1,0,0,0,65280)">
+				<varAnim name="ZIC102_SP" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(932,558,932,644),(0,1,16777215),3"></object>
+			<object objectID="10" description="(916,644,933,644),(0,1,16777215),4"></object>
+			<object objectID="15" description="(892,503,911,540),(5,1,0),(10,0,0),|PV|Arial|,(10,1,1,0,0,0,0)"></object>
+			<object objectID="15" description="(891,499,910,536),(5,1,0),(10,0,0),|PV|Arial|,(10,1,1,0,0,0,16776960)"></object>
+			<object objectID="15" description="(916,503,935,540),(5,1,0),(10,0,0),|SP|Arial|,(10,1,1,0,0,0,0)"></object>
+			<object objectID="15" description="(914,499,933,536),(5,1,0),(10,0,0),|SP|Arial|,(10,1,1,0,0,0,65280)"></object>
+			<object objectID="2" description="(891,33,959,483),3"></object>
+			<object objectID="11" description="(891,33,959,483),(0,1,16777215),(10,0,0)"></object>
+			<object objectID="10" description="(958,33,958,481),(0,1,0),3"></object>
+			<object objectID="10" description="(891,481,959,481),(0,1,0),4"></object>
+			<object objectID="15" description="(899,128,913,229),(0,1,0),(11,0,0),||Arial|,(8,2,0,0,0,0,65535)">
+				<varAnim name="ZIC102_KP" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(912,130,912,227),(0,1,16777215),3"></object>
+			<object objectID="10" description="(899,228,913,228),(0,1,16777215),4"></object>
+			<object objectID="15" description="(918,128,932,229),(0,1,0),(11,0,0),||Arial|,(8,2,0,0,0,0,65535)">
+				<varAnim name="ZIC102_TI" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(932,130,932,227),(0,1,16777215),3"></object>
+			<object objectID="10" description="(918,228,932,228),(0,1,16777215),4"></object>
+			<object objectID="15" description="(936,128,950,229),(0,1,0),(11,0,0),||Arial|,(8,2,0,0,0,0,65535)">
+				<varAnim name="ZIC102_TD" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(950,130,950,229),(0,1,16777215),3"></object>
+			<object objectID="10" description="(936,228,950,228),(0,1,16777215),4"></object>
+			<object objectID="11" description="(721,683,881,705),(0,1,0),(11,0,0)"></object>
+			<object objectID="11" description="(721,707,881,727),(0,1,0),(11,0,0)"></object>
+			<object objectID="11" description="(721,683,881,705),(0,1,0),(11,0,16776960)">
+				<varAnim name="ZT102_PV" typeName="REAL" description="Anim:0,|-|-|,(4,0),(0,0),ba:1,|0.0|3.0|,|0.0|3.0|,0"></varAnim>
+			</object>
+			<object objectID="11" description="(721,707,881,727),(0,1,0),(11,0,65280)">
+				<varAnim name="ZIC102_SP" typeName="REAL" description="Anim:0,|-|-|,(4,0),(0,0),ba:1,|0.0|3.0|,|0.0|3.0|,0"></varAnim>
+			</object>
+			<object objectID="11" description="(722,666,881,683),(0,1,255),(10,0,65280)"></object>
+			<object objectID="10" description="(723,667,723,680),(0,1,16777215),3"></object>
+			<object objectID="10" description="(799,667,799,680),(0,1,16777215),3"></object>
+			<object objectID="10" description="(762,667,762,680),(0,1,16777215),3"></object>
+			<object objectID="10" description="(839,667,839,680),(0,1,16777215),3"></object>
+			<object objectID="10" description="(743,669,743,676),(0,1,16777215),3"></object>
+			<object objectID="10" description="(781,669,781,676),(0,1,16777215),3"></object>
+			<object objectID="10" description="(819,669,819,676),(0,1,16777215),3"></object>
+			<object objectID="10" description="(859,669,859,676),(0,1,16777215),3"></object>
+			<object objectID="11" description="(722,666,881,683),(0,1,255),(10,0,65280)"></object>
+			<object objectID="11" description="(722,666,881,683),(0,1,8421504),(10,0,65280)"></object>
+			<object objectID="10" description="(878,667,878,680),(0,1,16777215),3"></object>
+			<object objectID="11" description="(721,732,881,752),(0,1,0),(11,0,0)"></object>
+			<object objectID="11" description="(721,731,881,753),(0,1,0),(11,0,16711935)">
+				<varAnim name="ZIC102_OUT" typeName="REAL" description="Anim:0,|-|-|,(4,0),(0,0),ba:1,|0.0|5.0|,|0.0|5.0|,0"></varAnim>
+			</object>
+			<object objectID="15" description="(938,498,957,548),(5,1,0),(10,0,0),|OUT|Arial|,(10,1,1,0,0,0,0)"></object>
+			<object objectID="15" description="(937,497,956,547),(5,1,0),(10,0,0),|OUT|Arial|,(10,1,1,0,0,0,16711935)"></object>
+			<object objectID="2" description="(937,496,957,547),2"></object>
+			<object objectID="15" description="(938,497,957,547),(5,1,0),(10,0,0),|OUT|Arial|,(10,1,1,0,0,0,0)"></object>
+			<object objectID="15" description="(937,496,956,546),(5,1,0),(10,0,0),|OUT|Arial|,(10,1,1,0,0,0,16711935)"></object>
+			<object objectID="15" description="(938,558,955,766),(0,1,0),(11,0,0),||Arial|,(9,0,1,0,0,0,16711935)">
+				<varAnim name="ZIC102_OUT" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(954,561,954,647),(0,1,16777215),3"></object>
+			<object objectID="10" description="(938,644,955,644),(0,1,16777215),4"></object>
+			<object objectID="15" description="(896,78,915,118),(5,1,0),(10,0,0),|Kp|Arial|,(9,2,1,0,0,0,16711680)"></object>
+			<object objectID="15" description="(913,51,932,118),(5,1,0),(10,0,0),|Ti (s.)|Arial|,(9,2,1,0,0,0,16711680)"></object>
+			<object objectID="15" description="(933,51,952,118),(5,1,0),(10,0,0),|Td (s.)|Arial|,(9,2,1,0,0,0,16711680)"></object>
+			<object objectID="11" description="(723,24,880,667),(0,1,0),(11,0,0)"></object>
+			<object objectID="10" description="(694,14,694,839),(0,1,16777215),3"></object>
+			<object objectID="10" description="(694,13,970,13),(0,1,16777215),4"></object>
+			<object objectID="11" description="(723,24,880,667),(0,1,0),(10,0,0)"></object>
+			<object objectID="11" description="(723,24,880,667),(0,1,0),(10,0,0)"></object>
+			<object objectID="11" description="(723,24,880,667),(0,1,0),(10,0,0)"></object>
+			<object objectID="18" description="(292,877,333,995),(-1,0,0,2),|START|">
+				<varPilot name="M101_START_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="18" description="(292,1015,333,1133),(-1,0,0,2),|STOP|">
+				<varPilot name="M101_STOP_PB" typeName="EBOOL" description="Pilot:|0|0|"></varPilot>
+			</object>
+			<object objectID="12" description="(261,1074,288,1102),(0,1,0),(11,0,255)">
+				<varAnim name="M101_RUN" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(261,1074,288,1102),(0,1,0),(11,0,65280)">
+				<varAnim name="M101_RUN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="11" description="(196,177,227,249),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(199,182,221,182),(0,1,8421504),3"></object>
+			<object objectID="10" description="(200,182,200,246),(0,1,8421504),3"></object>
+			<object objectID="14" description="(200,180,221,244),(0,1,16777215),(10,0,16777215),3:(244,200;244,221;180,221;),0"></object>
+			<object objectID="15" description="(202,182,221,227),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="MIX_SOL_EFF" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(202,227,221,244),(0,1,0),(11,0,0),|t\h|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="17" description="(936,1016,971,1157),(0,2,255,1)"></object>
+			<object objectID="15" description="(366,878,398,966),(5,1,0),(10,0,16711680),|AUTO\MAN|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="10" description="(234,533,234,597),(0,3,16711680),4">
+				<varAnim name="WATER_FLOW" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(234,416,234,513),(0,3,16711680),4">
+				<varAnim name="WATER_FLOW" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(235,418,279,418),(0,3,16711680),2">
+				<varAnim name="WATER_FLOW" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(610,506,610,621),(0,3,16512),4">
+				<varAnim name="FLOW_TK_KILN" typeName="BOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="2" description="(589,623,634,750),2"></object>
+			<object objectID="11" description="(590,623,634,720),(5,1,0),(11,0,8421504)"></object>
+			<object objectID="14" description="(589,716,632,750),(5,1,0),(11,0,8421504),4:(716,589;718,632;750,612;716,589;),0"></object>
+			<object objectID="15" description="(594,629,631,737),(5,1,0),(10,0,0),|To Rotary Kiln K-101|Courier New|,(9,0,0,0,0,0,16777215)"></object>
+			<object objectID="2" description="(211,597,256,724),2"></object>
+			<object objectID="11" description="(212,627,256,724),(5,1,0),(11,0,8421504)"></object>
+			<object objectID="14" description="(211,597,254,631),(5,1,0),(11,0,8421504),4:(631,211;629,254;597,234;631,211;),0"></object>
+			<object objectID="15" description="(215,645,252,722),(5,1,0),(10,0,0),|Process Water|Courier New|,(9,0,0,0,0,0,16777215)"></object>
+			<object objectID="18" description="(387,938,419,973),(-1,0,0,0),||">
+				<varPilot name="ZIC102_AUTO" typeName="EBOOL" description="Pilot:|0|1|"></varPilot>
+			</object>
+			<object objectID="15" description="(392,881,424,927),(5,1,0),(10,0,16711680),|AUTO¤¤|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(781,858,804,1036),(5,1,0),(10,0,16711680),|SP, mm|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(805,858,828,1036),(5,1,0),(10,0,16711680),|MAN OUT, V|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(830,858,853,1036),(5,1,0),(10,0,16711680),|Kp|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(851,858,874,1036),(5,1,0),(10,0,16711680),|Ti, s|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(875,858,898,1036),(5,1,0),(10,0,16711680),|Td, s|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="15" description="(900,858,923,1036),(5,1,0),(10,0,16711680),|Disturbance, V|Courier New|,(10,0,0,0,0,0,0)"></object>
+			<object objectID="19" description="(777,1037,799,1113),(-1,1,0,0)">
+				<varPilot name="ZIC102_SP" typeName="REAL" description="Pilot:|0.0|3.0|"></varPilot>
+			</object>
+			<object objectID="19" description="(802,1037,824,1113),(-1,1,0,0)">
+				<varPilot name="ZIC102_MAN" typeName="REAL" description="Pilot:|0.0|5.0|"></varPilot>
+			</object>
+			<object objectID="19" description="(827,1037,849,1113),(-1,1,0,0)">
+				<varPilot name="ZIC102_KP" typeName="REAL" description="Pilot:|0.0|20.0|"></varPilot>
+			</object>
+			<object objectID="19" description="(852,1037,874,1113),(-1,1,0,0)">
+				<varPilot name="ZIC102_TI" typeName="REAL" description="Pilot:|0.001|1.0|"></varPilot>
+			</object>
+			<object objectID="19" description="(878,1037,900,1113),(-1,1,0,0)">
+				<varPilot name="ZIC102_TD" typeName="REAL" description="Pilot:|0.0|0.1|"></varPilot>
+			</object>
+			<object objectID="19" description="(904,1037,926,1113),(-1,1,0,0)">
+				<varPilot name="FCV102_DIST" typeName="REAL" description="Pilot:|-2.0|2.0|"></varPilot>
+			</object>
+			<object objectID="10" description="(723,83,878,83),(0,1,12632256),4"></object>
+			<object objectID="10" description="(723,135,878,135),(0,1,12632256),4"></object>
+			<object objectID="10" description="(723,192,878,192),(0,1,12632256),4"></object>
+			<object objectID="10" description="(723,244,878,244),(0,1,12632256),4"></object>
+			<object objectID="10" description="(723,244,878,244),(0,1,12632256),4"></object>
+			<object objectID="10" description="(723,296,878,296),(0,1,12632256),4"></object>
+			<object objectID="10" description="(723,349,878,349),(0,1,12632256),4"></object>
+			<object objectID="10" description="(723,401,878,401),(0,1,12632256),4"></object>
+			<object objectID="10" description="(723,401,878,401),(0,1,12632256),4"></object>
+			<object objectID="10" description="(723,454,878,454),(0,1,12632256),4"></object>
+			<object objectID="10" description="(723,510,878,510),(0,1,12632256),4"></object>
+			<object objectID="10" description="(722,562,877,562),(0,1,12632256),4"></object>
+			<object objectID="10" description="(723,615,878,615),(0,1,12632256),4"></object>
+			<object objectID="10" description="(743,21,743,659),(0,1,12632256),4"></object>
+			<object objectID="10" description="(762,21,762,659),(0,1,12632256),4"></object>
+			<object objectID="10" description="(781,24,781,662),(0,1,12632256),4"></object>
+			<object objectID="10" description="(799,24,799,662),(0,1,12632256),4"></object>
+			<object objectID="10" description="(818,21,818,659),(0,1,12632256),4"></object>
+			<object objectID="10" description="(838,24,838,662),(0,1,12632256),4"></object>
+			<object objectID="10" description="(858,24,858,662),(0,1,12632256),4"></object>
+			<object objectID="11" description="(721,22,882,669),(0,1,0),(10,0,0)">
+				<varAnim name="ZT102_PV" typeName="REAL" description="Anim:0,|-|-|,(3,0),(0,0),ch:|0.0|3.0|,(1,2,16776960)"></varAnim>
+			</object>
+			<object objectID="11" description="(721,23,882,670),(0,1,0),(10,0,0)">
+				<varAnim name="ZIC102_SP" typeName="REAL" description="Anim:0,|-|-|,(3,0),(0,0),ch:|0.0|3.0|,(1,2,65280)"></varAnim>
+			</object>
+			<object objectID="11" description="(721,21,882,668),(0,1,0),(10,0,0)">
+				<varAnim name="ZIC102_OUT" typeName="REAL" description="Anim:0,|-|-|,(3,0),(0,0),ch:|0.0|5.0|,(1,2,16711935)"></varAnim>
+			</object>
+			<object objectID="2" description="(334,170,602,262),28"></object>
+			<object objectID="11" description="(334,170,602,262),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="11" description="(356,176,531,255),(0,1,0),(11,0,8421504)"></object>
+			<object objectID="11" description="(375,205,507,220),(0,1,0),(11,0,0)"></object>
+			<object objectID="11" description="(334,172,601,262),(0,1,16777215),(10,0,12632256)"></object>
+			<object objectID="10" description="(601,172,601,262),(0,1,8421504),3"></object>
+			<object objectID="10" description="(334,260,602,260),(0,1,8421504),4"></object>
+			<object objectID="11" description="(375,205,507,220),(0,1,0),(11,0,4227327)">
+				<varAnim name="LT106_PV" typeName="REAL" description="Anim:0,|-|-|,(4,0),(0,0),ba:1,|0.0|100.0|,|0.0|100.0|,4227327"></varAnim>
+			</object>
+			<object objectID="11" description="(375,223,507,236),(0,1,255),(10,0,65280)"></object>
+			<object objectID="10" description="(377,223,377,235),(0,1,16777215),3"></object>
+			<object objectID="10" description="(440,223,440,235),(0,1,16777215),3"></object>
+			<object objectID="10" description="(410,223,410,235),(0,1,16777215),3"></object>
+			<object objectID="10" description="(474,223,474,235),(0,1,16777215),3"></object>
+			<object objectID="10" description="(394,227,394,233),(0,1,16777215),3"></object>
+			<object objectID="10" description="(427,227,427,233),(0,1,16777215),3"></object>
+			<object objectID="10" description="(457,227,457,233),(0,1,16777215),3"></object>
+			<object objectID="10" description="(490,227,490,233),(0,1,16777215),3"></object>
+			<object objectID="15" description="(362,196,375,231),(5,1,0),(11,0,0),|100|Arial|,(8,1,1,0,0,0,65535)"></object>
+			<object objectID="15" description="(339,182,353,251),(0,1,0),(10,0,0),|LEVEL|Arial|,(8,1,1,0,0,0,16711680)"></object>
+			<object objectID="10" description="(336,182,350,182),(0,1,16777215),3"></object>
+			<object objectID="10" description="(339,182,339,251),(0,1,16777215),3"></object>
+			<object objectID="15" description="(572,196,586,237),(5,1,0),(10,0,0),|%|Arial|,(8,1,1,0,0,0,65535)"></object>
+			<object objectID="11" description="(375,223,507,236),(0,1,255),(10,0,65280)"></object>
+			<object objectID="11" description="(375,223,507,236),(0,1,8421504),(10,0,65280)"></object>
+			<object objectID="10" description="(504,225,504,237),(0,1,16777215),3"></object>
+			<object objectID="15" description="(548,183,566,251),(0,1,0),(11,0,0),||Arial|,(8,1,1,0,0,0,16776960)">
+				<varAnim name="LT106_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="10" description="(548,249,566,249),(0,1,16777215),4"></object>
+			<object objectID="10" description="(563,183,563,249),(0,1,16777215),3"></object>
+			<object objectID="15" description="(509,196,522,231),(5,1,0),(11,0,0),|0|Arial|,(8,1,1,0,0,0,65535)"></object>
+			<object objectID="13" description="(72,766,79,772),(0,1,16777215),(10,0,0),3"></object>
+			<object objectID="2" description="(193,495,245,545),12"></object>
+			<object objectID="12" description="(219,495,245,544),(0,1,0),(11,0,8421376)"></object>
+			<object objectID="12" description="(226,512,241,529),(0,1,0),(11,0,65280)">
+				<varAnim name="FCV102_OPEN" typeName="EBOOL" description="Anim:2,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="12" description="(226,512,241,529),(0,1,0),(11,0,255)">
+				<varAnim name="FCV102_OPEN" typeName="EBOOL" description="Anim:1,|-|-|,(0,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="11" description="(205,514,220,525),(0,1,0),(11,0,0)"></object>
+			<object objectID="11" description="(219,536,245,545),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="11" description="(219,495,245,504),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="13" description="(193,520,208,544),(0,1,0),(11,0,8421504),2"></object>
+			<object objectID="13" description="(193,495,208,519),(0,1,0),(11,0,8421504),4"></object>
+			<object objectID="10" description="(193,518,208,518),(0,1,8421504),4"></object>
+			<object objectID="11" description="(215,507,220,531),(0,1,0),(11,0,8421376)"></object>
+			<object objectID="11" description="(238,519,241,519),(0,1,0),(10,0,0)"></object>
+			<object objectID="13" description="(231,519,238,525),(0,1,16777215),(10,0,0),3"></object>
+			<object objectID="2" description="(485,46,511,139),3"></object>
+			<object objectID="11" description="(485,46,511,139),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="15" description="(489,49,508,100),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="DT105_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(489,101,508,136),(0,1,0),(11,0,0),|kg\m3|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="2" description="(393,531,461,610),12"></object>
+			<object objectID="11" description="(393,531,424,610),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(396,536,418,536),(0,1,8421504),3"></object>
+			<object objectID="10" description="(397,536,397,606),(0,1,8421504),3"></object>
+			<object objectID="14" description="(397,535,418,605),(0,1,16777215),(10,0,16777215),3:(605,397;605,418;535,418;),0"></object>
+			<object objectID="15" description="(399,536,418,586),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="LT106_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(399,586,418,605),(0,1,0),(11,0,0),|%|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="11" description="(430,531,461,610),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(433,536,455,536),(0,1,8421504),3"></object>
+			<object objectID="10" description="(434,536,434,606),(0,1,8421504),3"></object>
+			<object objectID="14" description="(434,535,455,605),(0,1,16777215),(10,0,16777215),3:(605,434;605,455;535,455;),0"></object>
+			<object objectID="15" description="(436,536,455,586),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="MIX_V" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(436,586,455,605),(0,1,0),(11,0,0),|m3|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="2" description="(167,943,198,1059),6"></object>
+			<object objectID="11" description="(167,943,198,1059),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(170,951,192,951),(0,1,8421504),3"></object>
+			<object objectID="10" description="(171,951,171,1054),(0,1,8421504),3"></object>
+			<object objectID="14" description="(171,948,192,1051),(0,1,16777215),(10,0,16777215),3:(1051,171;1051,192;948,192;),0"></object>
+			<object objectID="15" description="(173,951,192,1023),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="ZT102_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(173,1024,192,1051),(0,1,0),(11,0,0),|mm|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="2" description="(616,521,647,603),6"></object>
+			<object objectID="11" description="(616,521,647,603),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(619,526,641,526),(0,1,8421504),3"></object>
+			<object objectID="10" description="(620,526,620,599),(0,1,8421504),3"></object>
+			<object objectID="14" description="(620,525,641,598),(0,1,16777215),(10,0,16777215),3:(598,620;598,641;525,641;),0"></object>
+			<object objectID="15" description="(622,526,641,577),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="KILN_Q_M3H" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(622,578,641,598),(0,1,0),(11,0,0),|m3\h|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+			<object objectID="2" description="(252,486,283,564),6"></object>
+			<object objectID="11" description="(252,486,283,564),(0,1,0),(11,0,12632256)"></object>
+			<object objectID="10" description="(255,491,277,491),(0,1,8421504),3"></object>
+			<object objectID="10" description="(256,491,256,561),(0,1,8421504),3"></object>
+			<object objectID="14" description="(256,489,277,559),(0,1,16777215),(10,0,16777215),3:(559,256;559,277;489,277;),0"></object>
+			<object objectID="15" description="(258,491,277,539),(0,1,0),(11,0,0),||Arial Narrow|,(8,1,0,0,0,0,65535)">
+				<varAnim name="FT102_PV" typeName="REAL" description="Anim:0,|-|-|,(1,0),(0,0)"></varAnim>
+			</object>
+			<object objectID="15" description="(258,540,277,558),(0,1,0),(11,0,0),|m3\h|Arial Narrow|,(8,1,0,0,0,0,65535)"></object>
+		</screen>
+	</IOScreen>
+	<Documentation version="V1.0">
+		<Station bDocumentationSave="0"></Station>
+		<Program_ST nMode="0" bXRef="0" bVariableUsed="0"></Program_ST>
+		<Program_IL nMode="0"></Program_IL>
+		<Program_FBD nMode="0"></Program_FBD>
+		<Program_LD nMode="0" bXRef="0" bVariableUsed="0"></Program_LD>
+		<Program_SFC nMode="0"></Program_SFC>
+		<OperatorScreens nSort="0" bMessageList="0" bGraphic="1" bVariable="0"></OperatorScreens>
+		<Variables_FBInstances nSort="0" bExpandArray="0" bExpandStructure="0" nProfile="0" b984Address="0"></Variables_FBInstances>
+		<TitlePage sDesigner="" sProject=""></TitlePage>
+		<General sGeneralInfo=""></General>
+		<Footer sAuthor="" sDepartment="" sBitmapPath="" sFreeText1="" sFreeText2="" sIndustrialProperty=""></Footer>
+	</Documentation>
+	<settings version="410">
+		<!--group unity.Settings-->
+		<!--group unity.General-->
+		<!--group unity.ManageBuildMessages-->
+		<entryvalue ident="unity.variableNotUsed" value="0"></entryvalue>
+		<entryvalue ident="unity.multiWritingOfVar" value="0"></entryvalue>
+		<entryvalue ident="unity.paramNotAssign" value="0"></entryvalue>
+		<entryvalue ident="unity.multiFBInstance" value="0"></entryvalue>
+		<entryvalue ident="unity.ddtMappingCompat" value="0"></entryvalue>
+		<entryvalue ident="unity.overlOfAdd" value="1"></entryvalue>
+		<entryvalue ident="unity.missingGatewayIPaddress" value="1"></entryvalue>
+		<entryvalue ident="unity.WarningsActif" value="1"></entryvalue>
+		<entryvalue ident="unity.NbWarnings" value="500"></entryvalue>
+		<entryvalue ident="unity.ErrorsActif" value="1"></entryvalue>
+		<entryvalue ident="unity.NbErrors" value="500"></entryvalue>
+		<!--group unity.BuildSettings-->
+		<entryvalue ident="unity.createNewDataBlockOnline" value="1"></entryvalue>
+		<entryvalue ident="unity.freeKbytes" value="1"></entryvalue>
+		<entryvalue ident="unity.virtCodeGenEnable" value="0"></entryvalue>
+		<entryvalue ident="unity.ldLink" value="1"></entryvalue>
+		<entryvalue ident="unity.ldOptCode" value="0"></entryvalue>
+		<entryvalue ident="unity.ApplyOnLineModif" value="1"></entryvalue>
+		<entryvalue ident="unity.IOScanningMode" value="0"></entryvalue>
+		<!--group unity.SaveOnDownload-->
+		<entryvalue ident="unity.SaveOnDownloadSTA" value="1"></entryvalue>
+		<entryvalue ident="unity.SaveOnDownloadSTU" value="0"></entryvalue>
+		<entryvalue ident="unity.SaveOnDownloadXVM" value="0"></entryvalue>
+		<!--group unity.PLCEmbeddedData-->
+		<entryvalue ident="unity.dataDictionary" value="0"></entryvalue>
+		<entryvalue ident="unity.dataDictionaryPreload" value="0"></entryvalue>
+		<entryvalue ident="unity.dataDictionaryChangeTimeOut" value="40"></entryvalue>
+		<entryvalue ident="unity.dataDictionaryOnlyHMIvariables" value="0"></entryvalue>
+		<entryvalue ident="unity.dataDictionaryWithProcessNamespace" value="0"></entryvalue>
+		<entryvalue ident="unity.actif" value="1"></entryvalue>
+		<entryvalue ident="unity.comment" value="1"></entryvalue>
+		<entryvalue ident="unity.animTable" value="0"></entryvalue>
+		<entryvalue ident="unity.ETSManagementMode" value="1"></entryvalue>
+		<entryvalue ident="unity.OptimizeOnlineChange" value="0"></entryvalue>
+		<!--group unity.PLCdiagnostics-->
+		<entryvalue ident="unity.application" value="0"></entryvalue>
+		<entryvalue ident="unity.applevel" value="0"></entryvalue>
+		<entryvalue ident="unity.system" value="1"></entryvalue>
+		<entryvalue ident="unity.language" value="2"></entryvalue>
+		<entryvalue ident="unity.RackViewerDiag" value="1"></entryvalue>
+		<entryvalue ident="unity.RackViewerVariableNames" value="0"></entryvalue>
+		<entryvalue ident="unity.ProgViewerDiag" value="0"></entryvalue>
+		<entryvalue ident="unity.PLCEventLogging" value="0"></entryvalue>
+		<entryvalue ident="unity.SYSLOGServerAddress" value="0.0.0.0"></entryvalue>
+		<entryvalue ident="unity.SYSLOGServerPort" value="601"></entryvalue>
+		<entryvalue ident="unity.SYSLOGServerProtocol" value="0"></entryvalue>
+		<!--group unity.PLCBehaviour-->
+		<entryvalue ident="unity.Reset_M_Stop_Run" value="0"></entryvalue>
+		<!--group unity.Path-->
+		<entryvalue ident="unity.HyperlinkRootPath" value=""></entryvalue>
+		<!--group unity.Time-->
+		<entryvalue ident="unity.TimeStampingMode" value="1"></entryvalue>
+		<entryvalue ident="unity.MaxEventsSored" value="0"></entryvalue>
+		<entryvalue ident="unity.CustomTimeZone" value="0"></entryvalue>
+		<entryvalue ident="unity.TimeZone" value="60"></entryvalue>
+		<entryvalue ident="unity.TimeZoneOffset" value="300"></entryvalue>
+		<entryvalue ident="unity.AdjustClock" value="0"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingStartMonth" value="2"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingStartDay" value="0"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingStartOccurrence" value="1"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingStartHour" value="2"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingStartMinute" value="0"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingStartSecond" value="0"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingStartOffset" value="0"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingEndMonth" value="10"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingEndDay" value="0"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingEndOccurrence" value="1"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingEndHour" value="3"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingEndMinute" value="0"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingEndSecond" value="0"></entryvalue>
+		<entryvalue ident="unity.DaylightSavingEndOffset" value="0"></entryvalue>
+		<!--group unity.Configuration-->
+		<entryvalue ident="unity.PreferredIOVision" value="0"></entryvalue>
+		<entryvalue ident="unity.PreferredIOVision_Q_EIO" value="0"></entryvalue>
+		<!--group unity.Variables-->
+		<entryvalue ident="unity.leadingDigit" value="0"></entryvalue>
+		<entryvalue ident="unity.CharSet" value="0"></entryvalue>
+		<entryvalue ident="unity.EBoolEdge" value="1"></entryvalue>
+		<entryvalue ident="unity.intDIntAsWordDWord" value="1"></entryvalue>
+		<entryvalue ident="unity.extractAnyBit" value="1"></entryvalue>
+		<entryvalue ident="unity.directRepArray" value="0"></entryvalue>
+		<entryvalue ident="unity.dynamicArray" value="0"></entryvalue>
+		<entryvalue ident="unity.arraySizeCompCheck" value="0"></entryvalue>
+		<entryvalue ident="unity.FastScanningForTrending" value="0"></entryvalue>
+		<entryvalue ident="unity.ForceReferenceInit" value="1"></entryvalue>
+		<entryvalue ident="unity.SaveRestoreDataRequest" value="0"></entryvalue>
+		<!--group unity.Program-->
+		<!--group unity.Languages-->
+		<entryvalue ident="unity.withFBD" value="1"></entryvalue>
+		<entryvalue ident="unity.withLD" value="1"></entryvalue>
+		<entryvalue ident="unity.withSFC" value="1"></entryvalue>
+		<entryvalue ident="unity.withIL" value="1"></entryvalue>
+		<entryvalue ident="unity.withST" value="1"></entryvalue>
+		<entryvalue ident="unity.with984" value="1"></entryvalue>
+		<!--group unity.languagecommon-->
+		<entryvalue ident="unity.generalProc" value="1"></entryvalue>
+		<entryvalue ident="unity.generalSub" value="1"></entryvalue>
+		<entryvalue ident="unity.nestedComment" value="0"></entryvalue>
+		<entryvalue ident="unity.multiAssign" value="0"></entryvalue>
+		<entryvalue ident="unity.emptyParam" value="1"></entryvalue>
+		<entryvalue ident="unity.STExpressions" value="1"></entryvalue>
+		<entryvalue ident="unity.RemanentLink" value="0"></entryvalue>
+		<entryvalue ident="unity.LDStructComment" value="0"></entryvalue>
+		<entryvalue ident="unity.implicitTypeConv" value="0"></entryvalue>
+		<!--group unity.FBD-->
+		<entryvalue ident="unity.FBDNbRow" value="240"></entryvalue>
+		<entryvalue ident="unity.FBDNbColumn" value="360"></entryvalue>
+		<!--group unity.LD-->
+		<entryvalue ident="unity.LDRightJustify" value="0"></entryvalue>
+		<entryvalue ident="unity.LDNbColumn" value="11"></entryvalue>
+		<entryvalue ident="unity.LDCellWidth" value="0"></entryvalue>
+		<entryvalue ident="unity.SingleScanEdgeDetectionEBool" value="0"></entryvalue>
+		<!--group unity.MixedDisplay-->
+		<entryvalue ident="unity.LDNbLinesCmt" value="1"></entryvalue>
+		<entryvalue ident="unity.LDNbLinesSym" value="1"></entryvalue>
+		<entryvalue ident="unity.LDNbLinesAdr" value="1"></entryvalue>
+		<!--group unity.SFC-->
+		<entryvalue ident="unity.macroSections" value="1"></entryvalue>
+		<entryvalue ident="unity.multiToken" value="0"></entryvalue>
+		<!--group unity.SFCmultiToken-->
+		<entryvalue ident="unity.nbActiveStep" value="32"></entryvalue>
+		<entryvalue ident="unity.nbActiveActions" value="96"></entryvalue>
+		<entryvalue ident="unity.setStep" value="1"></entryvalue>
+		<entryvalue ident="unity.parallelBranches" value="1"></entryvalue>
+		<entryvalue ident="unity.multiEvolution" value="1"></entryvalue>
+		<!--group unity.ST-->
+		<entryvalue ident="unity.jumpAndLabel" value="0"></entryvalue>
+		<!--group unity.LL984-->
+		<entryvalue ident="unity.SKPenabled" value="1"></entryvalue>
+		<!--group unity.NetworkDisplay-->
+		<!--group unity.View1-->
+		<entryvalue ident="unity.View1Line1" value="0"></entryvalue>
+		<entryvalue ident="unity.View1Line2" value="0"></entryvalue>
+		<entryvalue ident="unity.View1Line3" value="0"></entryvalue>
+		<entryvalue ident="unity.View1Line4" value="0"></entryvalue>
+		<entryvalue ident="unity.View1Line5" value="0"></entryvalue>
+		<entryvalue ident="unity.View1Line6" value="0"></entryvalue>
+		<entryvalue ident="unity.View1Line7" value="1"></entryvalue>
+		<entryvalue ident="unity.View1FontHeight" value="10"></entryvalue>
+		<!--group unity.View2-->
+		<entryvalue ident="unity.View2Line1" value="0"></entryvalue>
+		<entryvalue ident="unity.View2Line2" value="0"></entryvalue>
+		<entryvalue ident="unity.View2Line3" value="0"></entryvalue>
+		<entryvalue ident="unity.View2Line4" value="0"></entryvalue>
+		<entryvalue ident="unity.View2Line5" value="0"></entryvalue>
+		<entryvalue ident="unity.View2Line6" value="3"></entryvalue>
+		<entryvalue ident="unity.View2Line7" value="1"></entryvalue>
+		<entryvalue ident="unity.View2FontHeight" value="10"></entryvalue>
+		<!--group unity.View3-->
+		<entryvalue ident="unity.View3Line1" value="0"></entryvalue>
+		<entryvalue ident="unity.View3Line2" value="0"></entryvalue>
+		<entryvalue ident="unity.View3Line3" value="0"></entryvalue>
+		<entryvalue ident="unity.View3Line4" value="0"></entryvalue>
+		<entryvalue ident="unity.View3Line5" value="0"></entryvalue>
+		<entryvalue ident="unity.View3Line6" value="2"></entryvalue>
+		<entryvalue ident="unity.View3Line7" value="1"></entryvalue>
+		<entryvalue ident="unity.View3FontHeight" value="10"></entryvalue>
+		<!--group unity.View4-->
+		<entryvalue ident="unity.View4Line1" value="0"></entryvalue>
+		<entryvalue ident="unity.View4Line2" value="0"></entryvalue>
+		<entryvalue ident="unity.View4Line3" value="0"></entryvalue>
+		<entryvalue ident="unity.View4Line4" value="0"></entryvalue>
+		<entryvalue ident="unity.View4Line5" value="4"></entryvalue>
+		<entryvalue ident="unity.View4Line6" value="3"></entryvalue>
+		<entryvalue ident="unity.View4Line7" value="1"></entryvalue>
+		<entryvalue ident="unity.View4FontHeight" value="10"></entryvalue>
+		<entryvalue ident="unity.LL984PrintingView" value="3"></entryvalue>
+		<entryvalue ident="unity.LL984ColumnWidth" value="1,000000"></entryvalue>
+		<!--group unity.OperatorScreens-->
+		<entryvalue ident="unity.fullScreen" value="0"></entryvalue>
+		<!--group unity.ControlledScreen-->
+		<entryvalue ident="unity.varCtrlScreen" value=""></entryvalue>
+		<entryvalue ident="unity.displayScreenControl" value="0"></entryvalue>
+		<entryvalue ident="unity.displayScreenNumber" value="0"></entryvalue>
+		<!--group unity.LastOpenedScreen-->
+		<entryvalue ident="unity.varDispScreen" value=""></entryvalue>
+	</settings>
+</FEFExchangeFile>

@@ -1,0 +1,5 @@
+Configuration,Pass_transient_tracking,Pass_stability_margins
+PI - Ziegler-Nichols,0,0
+PI - Relay / Tyreus-Luyben,0,0
+PID - Ziegler-Nichols,0,0
+PID - Relay / Tyreus-Luyben,0,1
